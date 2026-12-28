@@ -1,0 +1,50 @@
+elastic/README.md
+  s_44dbc98abbf8d8::t_51aac3db5c9544 9
+  s_44dbc98abbf8d8::t_95c0c9b49110d2 1-8,10-53
+rtl/dot4_tile.sv
+  s_44dbc98abbf8d8::t_04ce708c33b920 1-48
+elastic/boundary_check.sv
+  s_44dbc98abbf8d8::t_b8e9b905e445a5 3-33,35-37,40-44,46,48,50,54-63
+  s_44dbc98abbf8d8::t_dba32cc0e007b7 38,51-53
+  s_44dbc98abbf8d8::t_89b557e02171be 1-2,34,39,45,47,49
+formal/equiv.sh
+  s_44dbc98abbf8d8::t_44323a415394dd 5-7,32-36
+  s_44dbc98abbf8d8::t_78fd617a4362a2 1-4,8-31
+rtl/dot4.sv
+  s_44dbc98abbf8d8::t_441300cef5a1f7 1-63
+elastic/check.ys
+  s_44dbc98abbf8d8::t_dba32cc0e007b7 4
+  s_44dbc98abbf8d8::t_b8e9b905e445a5 1,8,16
+  s_44dbc98abbf8d8::t_8502f242c8219d 2-3,5-7,9-15
+tb/dot4_tb.sv
+  s_44dbc98abbf8d8::t_6976f779b16c65 1-64,68-93
+  s_44dbc98abbf8d8::t_fe8165b112605c 65-67
+.gitignore
+  s_44dbc98abbf8d8::t_8044092ef545c2 1
+README.md
+  s_44dbc98abbf8d8::t_bc4372937cc188 12-13,23-30,32
+  s_44dbc98abbf8d8::t_692b03ac280c89 40
+  s_44dbc98abbf8d8::t_41661057e7c46c 1-11,14-22,31,33-39
+  s_44dbc98abbf8d8::t_04f16fd6e15107 41-42
+elastic/wave_boundary.sv
+  s_44dbc98abbf8d8::t_dba32cc0e007b7 17-20,65
+  s_44dbc98abbf8d8::t_5be6dbb64c3257 1-16,21-64,66
+rtl/parity.sv
+  s_44dbc98abbf8d8::t_db69bb0a64b1bd 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8876e78a54907483065e87bb3d2c8c6e8d1474c9",
+  "prompts": {},
+  "sessions": {
+    "s_44dbc98abbf8d8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2be01-af77-7bb3-8e8a-81b9dfc56ab0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zeb Taylor <zceboys@gmail.com>"
+    }
+  }
+}
