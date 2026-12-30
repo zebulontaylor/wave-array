@@ -1,5 +1,8 @@
 # Select a clock from two delay taps
 
+To program both period and capture phase, use the
+[strobe controller](strobe/README.md).
+
 [`wave_clock`](wave_clock.sv) probes the [routed delay sensor](../../wave-physical/sensor/delay_sensor_wave.v)
 on a 10 ns reference and requests one of three periods from an external clock
 source. Use the [preset selector](../../wave-eda/calibration/autotune.py) to
