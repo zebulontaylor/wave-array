@@ -1,0 +1,43 @@
+read_verilog -sv rtl/dot4.sv rtl/dot4csa.sv
+proc
+
+# Expose the two carry-save pairs and the reference products without
+# changing either kernel's ports or cutting any path in the proof.
+expose dot4csa_wave/w:lo_s dot4csa_wave/w:lo_c dot4csa_wave/w:hi_s dot4csa_wave/w:hi_c
+expose dot4_pipe/w:products
+read_verilog -sv -formal <<SV
+module compare (
+    input clk,
+    input [15:0] a, b,
+    output low_ok, high_ok, merge_ok, matches
+);
+    wire [9:0] pipe_sum, wave_sum, lo_s, lo_c, hi_s, hi_c;
+    wire [31:0] products;
+    dot4_pipe reference (.clk, .a, .b, .sum(pipe_sum), .products);
+    dot4csa_wave candidate (.clk, .a, .b, .sum(wave_sum), .lo_s, .lo_c, .hi_s, .hi_c);
+
+    wire [9:0] left = lo_s + lo_c;
+    wire [9:0] right = hi_s + hi_c;
+    assign low_ok = (left == products[7:0] + products[15:8]);
+    assign high_ok = (right == products[23:16] + products[31:24]);
+
+    reg [9:0] merged, delayed;
+    always @(posedge clk) begin
+        merged <= left + right;
+        delayed <= wave_sum;
+    end
+    assign merge_ok = (wave_sum == merged);
+    assign matches = (pipe_sum == delayed);
+endmodule
+SV
+prep -top compare -flatten
+
+# Step 1 has arbitrary initial state. Prove each lane pair immediately
+# after launch and the final merge one edge later for all input streams.
+sat -seq 2 -prove-skip 1 -prove low_ok 1 -verify
+sat -seq 2 -prove-skip 1 -prove high_ok 1 -verify
+sat -seq 3 -prove-skip 2 -prove merge_ok 1 -verify
+
+# Reuse only facts established above, at the same steps. The extra flop
+# aligns the wave output with the reference after three edges.
+sat -seq 4 -set-at 2 low_ok 1 -set-at 2 high_ok 1 -set-at 3 merge_ok 1 -prove-skip 3 -prove matches 1 -verify
