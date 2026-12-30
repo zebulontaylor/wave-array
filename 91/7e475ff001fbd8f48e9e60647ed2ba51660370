@@ -1,0 +1,325 @@
+surfing/fec/decoder/__init__.py
+  s_f49d97ace27348::t_331a6c1c7c4528 41-50,55,64,129-130,135-136,139,143
+  s_f49d97ace27348::t_b85f9dd2f8bba3 1-40,51-54,56-63,65-128,131-134,137-138,140-142,144-157
+surfing/fec/decoder/README.md
+  s_f49d97ace27348::t_2b5bd936d46836 1-92
+surfing/fec/encoder/timing.py
+  s_f49d97ace27348::t_3ae2a71a86cc83 41,57,74-93,165,168,171,176-178,180,210-211,217-219,234,237-242
+  s_f49d97ace27348::t_13c987d3d5f729 1-6,8-40,42-56,58-73,94-164,166-167,172-175,181-191,201,206-209,212-216,220-233,235-236,243-247
+  s_f49d97ace27348::t_7f6d64227ba0dd 7,169-170,179,192-200,202-205
+surfing/fec/decoder/test_decoder.py
+  s_f49d97ace27348::t_83cbe2ee9d733b 1-2,4,6-8,13-163
+  s_f49d97ace27348::t_5ca52301ca6fef 3,5,9-12
+surfing/fec/pulses/replay.py
+  s_f49d97ace27348::t_4f89094000c254 1-66
+surfing/fec/rx/README.md
+  s_f49d97ace27348::t_4df66c1432d95e 1-79,83-113,140-160
+  s_f49d97ace27348::t_4229a9b8c369b2 80-82,114-139
+surfing/fec/rx/test_rx.py
+  s_f49d97ace27348::t_e9450527f2db1c 1-12,14-23,28,30,33,35,37-86
+  s_f49d97ace27348::t_20cc6a13926302 25-27
+  s_f49d97ace27348::t_612019b57da1d3 13,29,31-32,34,36
+  s_f49d97ace27348::t_a4b142dc59c939 24
+surfing/fec/eval/products/active.py
+  s_f49d97ace27348::t_4e34f2e407630c 1-184
+surfing/fec/bench/evidence.py
+  s_f49d97ace27348::t_16837cde878471 1-137
+surfing/fec/rx/resources.py
+  s_f49d97ace27348::t_5f0227029e81e4 1-23,26-28,31-32,41,52-62,71-99,105-143,146-169
+  s_f49d97ace27348::t_9226d72d267a52 24-25,29-30,43-51,63-70,100-104,144
+  s_f49d97ace27348::t_5ebbd1d644c131 33-40,42,145
+surfing/fec/eval/README.md
+  s_f49d97ace27348::t_f1c6a4b5d3ebdf 1-101
+surfing/fec/rx/key4.py
+  s_f49d97ace27348::t_ff907a462dd6c7 1-213
+surfing/fec/pulses/README.md
+  s_f49d97ace27348::t_d0810b6d59f942 1-195
+surfing/fec/fold/README.md
+  s_f49d97ace27348::t_537ad2c608c393 1-77,79-116
+  s_f49d97ace27348::t_e22e4f00923188 78
+surfing/fec/fold/generate.py
+  s_f49d97ace27348::t_6ee59ef75cbe34 1-156
+surfing/fec/encoder/README.md
+  s_f49d97ace27348::t_4c5d474ffc1c92 1-181
+surfing/fec/syndrome/balanced.py
+  s_f49d97ace27348::t_beeff813791737 1-79
+surfing/fec/syndrome/prove.py
+  s_f49d97ace27348::t_7960e2ff5e7b68 1-235,285-310,312-315
+  s_f49d97ace27348::t_eaae640d856c95 236-284,311
+surfing/fec/eval/products/equivalence.py
+  s_f49d97ace27348::t_757cd3f2b3f45b 1-112
+surfing/fec/README.md
+  s_f49d97ace27348::t_14f425386fe28c 1-102
+surfing/fec/bench/README.md
+  s_f49d97ace27348::t_7c18fe7309969b 1-85
+surfing/fec/bench/bank.py
+  s_f49d97ace27348::t_907d9b98c421b4 1-106
+surfing/fec/bench/evidence.json
+  s_f49d97ace27348::t_3d9921d91ee35f 1-748
+surfing/fec/bench/fec_bank_tb.sv
+  s_f49d97ace27348::t_29ca316b49cd09 1-55
+surfing/fec/bench/fec_pulses_tb.sv
+  s_f49d97ace27348::t_07f49fee883569 1-94
+surfing/fec/bench/fec_tb.sv
+  s_f49d97ace27348::t_3b11ba8ab1276f 1-75
+surfing/fec/bench/pulse.py
+  s_f49d97ace27348::t_844a1f486fdcb0 1-42
+surfing/fec/bench/run.py
+  s_f49d97ace27348::t_9a3a340cc3367c 1-175
+surfing/fec/bench/test_bench.py
+  s_f49d97ace27348::t_2078e36ca1a7d3 1-46
+surfing/fec/channel/README.md
+  s_f49d97ace27348::t_4972ede79b677e 1-112
+surfing/fec/channel/cases.py
+  s_f49d97ace27348::t_ab3df3bb7e70bd 1-98
+surfing/fec/channel/lanes.py
+  s_f49d97ace27348::t_16796e4c753541 1-72
+surfing/fec/channel/markers.py
+  s_f49d97ace27348::t_4c16c7ecdfd78f 1-70
+surfing/fec/channel/results.json
+  s_f49d97ace27348::t_ba969d7ed9235c 1-361
+surfing/fec/channel/run.py
+  s_f49d97ace27348::t_39a173ea52c69a 1-80
+surfing/fec/channel/sweep.py
+  s_f49d97ace27348::t_a094bfc290d8a7 1-120
+surfing/fec/channel/test_channel.py
+  s_f49d97ace27348::t_afb3cb13ad9ef2 1-168
+surfing/fec/encoder/fec_encode_stream.sv
+  s_f49d97ace27348::t_226dce1850732d 1-140
+surfing/fec/encoder/fec_tx_tb.sv
+  s_f49d97ace27348::t_f5225439cb5efc 1-95
+surfing/fec/encoder/generate.py
+  s_f49d97ace27348::t_7779351077b2fa 1-78
+surfing/fec/encoder/group4/fec_tx_group_tb.sv
+  s_f49d97ace27348::t_5003818edd0882 1-48
+surfing/fec/encoder/group4/generate.py
+  s_f49d97ace27348::t_2f8923867321cb 1-156
+surfing/fec/encoder/group4/prove.py
+  s_f49d97ace27348::t_48c07248fa104a 1-54
+surfing/fec/encoder/group4/run.py
+  s_f49d97ace27348::t_05f5787908f3df 1-62
+surfing/fec/encoder/history.sby
+  s_f49d97ace27348::t_4e2f9974897b5f 1-19
+surfing/fec/encoder/history_check.sv
+  s_f49d97ace27348::t_1dc9b7dd23383b 1-24
+surfing/fec/encoder/prove.py
+  s_f49d97ace27348::t_60695e9a06425f 1-113
+surfing/fec/encoder/run.py
+  s_f49d97ace27348::t_a6f0a8e1f45f90 1-169
+surfing/fec/encoder/timing.json
+  s_f49d97ace27348::t_599fc6d1dca758 1-358
+surfing/fec/eval/fec_eval_tb.sv
+  s_f49d97ace27348::t_5d86efc3b280e8 1-57
+surfing/fec/eval/generate.py
+  s_f49d97ace27348::t_4ebffb32aa8da2 1-206
+surfing/fec/eval/products/active.json
+  s_f49d97ace27348::t_7c235e0f556aab 1-55
+surfing/fec/eval/products/active_trace.py
+  s_f49d97ace27348::t_d52f316cafb053 1-84
+surfing/fec/eval/products/fec_products_rx_tb.sv
+  s_f49d97ace27348::t_767e091a121fda 1-68
+surfing/fec/eval/products/fec_products_tb.sv
+  s_f49d97ace27348::t_2ce2806fcee808 1-90
+surfing/fec/eval/products/generate.py
+  s_f49d97ace27348::t_a4f29b43e9bd4a 1-77
+surfing/fec/eval/products/pair/interface.v
+  s_f49d97ace27348::t_ecf3cb0c8c829a 1-14
+surfing/fec/eval/products/pair/timing.tcl
+  s_f49d97ace27348::t_eb65266462d910 1-40
+surfing/fec/eval/products/prove.sv
+  s_f49d97ace27348::t_b9de495f39c336 1-27
+surfing/fec/eval/products/prove.ys
+  s_f49d97ace27348::t_fd72efb4bb3979 1-3
+surfing/fec/eval/products/rejected.json
+  s_f49d97ace27348::t_cdb1b3a1c2eed9 1-33
+surfing/fec/eval/products/run.py
+  s_f49d97ace27348::t_7d8c208e05344a 1-166
+surfing/fec/eval/products/trace.json
+  s_f49d97ace27348::t_63cdac10075dae 1-641
+surfing/fec/eval/products/trace.py
+  s_f49d97ace27348::t_844a7be6c2b35b 1-88
+surfing/fec/eval/run.py
+  s_f49d97ace27348::t_d0ba0da092ee40 1-148
+surfing/fec/eval/test_eval.py
+  s_f49d97ace27348::t_f4d2a0c776d204 1-56
+surfing/fec/fold/evidence.py
+  s_f49d97ace27348::t_82a7df5c0328de 1-54
+surfing/fec/fold/fec_fold_tb.sv
+  s_f49d97ace27348::t_877d7c43817d05 1-47
+surfing/fec/fold/prove.py
+  s_f49d97ace27348::t_21f6797bf7da50 1-155
+surfing/fec/fold/results.json
+  s_f49d97ace27348::t_ef1cc51270ccfe 1-52
+surfing/fec/fold/run.py
+  s_f49d97ace27348::t_e078e05888d36b 1-108
+surfing/fec/gearbox/fec_bank.sv
+  s_f49d97ace27348::t_7938e3926f50e4 1-109
+surfing/fec/gearbox/fec_link.sv
+  s_f49d97ace27348::t_5dfb8ebca2d599 1-161
+surfing/fec/gearbox/fec_link_tb.sv
+  s_f49d97ace27348::t_688bcf90ee5592 1-68
+surfing/fec/gearbox/fec_projected_tb.sv
+  s_f49d97ace27348::t_bcc5465921b676 1-95
+surfing/fec/gearbox/fec_striped.sv
+  s_f49d97ace27348::t_9795e8cddd4d98 1-322
+surfing/fec/gearbox/projected.py
+  s_f49d97ace27348::t_49be6f8f73031f 1-127
+surfing/fec/gearbox/striped.py
+  s_f49d97ace27348::t_03ecbf5b74b6d7 1-46
+surfing/fec/gearbox/vectors.py
+  s_f49d97ace27348::t_038c583be6211f 1-176
+surfing/fec/key/README.md
+  s_f49d97ace27348::t_7c9f5bb17a44b1 1-106
+surfing/fec/key/fec_key.sv
+  s_f49d97ace27348::t_f12040efc06ca3 1-118
+surfing/fec/key/fec_key_tb.sv
+  s_f49d97ace27348::t_94e953b9c564a2 1-43
+surfing/fec/key/interleaved/README.md
+  s_f49d97ace27348::t_2174df542de58d 1-114
+surfing/fec/key/interleaved/fec_key4.sv
+  s_f49d97ace27348::t_df7824c433770f 1-216
+surfing/fec/key/interleaved/fec_key4_tb.sv
+  s_f49d97ace27348::t_d3dec9c3897d48 1-48
+surfing/fec/key/interleaved/negative.py
+  s_f49d97ace27348::t_da9fcc4060b19c 1-42
+surfing/fec/key/interleaved/product.sv
+  s_f49d97ace27348::t_cf160833cc3260 1-16
+surfing/fec/key/interleaved/product.ys
+  s_f49d97ace27348::t_d77b2f48d7f2c5 1-14
+surfing/fec/key/interleaved/run.py
+  s_f49d97ace27348::t_0b37d45a518b38 1-106
+surfing/fec/key/interleaved/schedule.sv
+  s_f49d97ace27348::t_4926fa6e51d62f 1-168
+surfing/fec/key/interleaved/schedule.ys
+  s_f49d97ace27348::t_f886c3c3cdb2a3 1-12
+surfing/fec/key/interleaved/small.json
+  s_f49d97ace27348::t_fb7241f7cf99f1 1-108
+surfing/fec/key/interleaved/small.py
+  s_f49d97ace27348::t_e76eef9e038bd4 1-66
+surfing/fec/key/interleaved/timing.json
+  s_f49d97ace27348::t_03a33a2c89ddc7 1-206
+surfing/fec/key/interleaved/timing.py
+  s_f49d97ace27348::t_af3d3276048ff1 1-194
+surfing/fec/key/measure.tcl
+  s_f49d97ace27348::t_089bf7452e4ae9 1-46
+surfing/fec/key/product.sv
+  s_f49d97ace27348::t_71da88d1c3f301 1-16
+surfing/fec/key/product.ys
+  s_f49d97ace27348::t_bb822418de1c0c 1-4
+surfing/fec/key/run.py
+  s_f49d97ace27348::t_f2d4207833a685 1-210
+surfing/fec/key/schedule.sv
+  s_f49d97ace27348::t_910d776f6e1ddc 1-53
+surfing/fec/key/schedule.ys
+  s_f49d97ace27348::t_b3cb0d6c24dcfd 1-13
+surfing/fec/key/test_key.py
+  s_f49d97ace27348::t_975bddcf88365a 1-51
+surfing/fec/key/timing.json
+  s_f49d97ace27348::t_23e63365ec20fa 1-115
+surfing/fec/key/timing.py
+  s_f49d97ace27348::t_32636f886879f0 1-170
+surfing/fec/pulses/adapter.py
+  s_f49d97ace27348::t_29461deaa86b54 1-57
+surfing/fec/pulses/clock_tables.json
+  s_f49d97ace27348::t_ede6d8e8e67d35 1-64
+surfing/fec/pulses/clock_tables.py
+  s_f49d97ace27348::t_e391d36d546a0e 1-70
+surfing/fec/pulses/emit.py
+  s_f49d97ace27348::t_09ff79fa1c222d 1-55
+surfing/fec/pulses/observed.py
+  s_f49d97ace27348::t_bee54265141c21 1-104
+surfing/fec/pulses/product.py
+  s_f49d97ace27348::t_203e2c81e58096 1-61
+surfing/fec/pulses/projected.py
+  s_f49d97ace27348::t_5d8e187cf24a7d 1-167
+surfing/fec/pulses/projected_tx.py
+  s_f49d97ace27348::t_b518b802fd4072 1-68
+surfing/fec/pulses/register.py
+  s_f49d97ace27348::t_0d06aab137d51b 1-119
+surfing/fec/pulses/test_adapter.py
+  s_f49d97ace27348::t_6fcb6f6e6ec557 1-54
+surfing/fec/pulses/test_profiles.py
+  s_f49d97ace27348::t_ba18a99dee5faf 1-50
+surfing/fec/pulses/trained.py
+  s_f49d97ace27348::t_d37f54f5ef4b0b 1-139
+surfing/fec/reference/README.md
+  s_f49d97ace27348::t_3a87d6e3fd4459 1-70
+surfing/fec/reference/annex.py
+  s_f49d97ace27348::t_cecb3ecd1ea561 1-75
+surfing/fec/reference/rs544.py
+  s_f49d97ace27348::t_7cbf5adb0270fc 1-97
+surfing/fec/reference/test_rs544.py
+  s_f49d97ace27348::t_f067d8b7ced61d 1-103
+surfing/fec/reference/vectors.py
+  s_f49d97ace27348::t_f5e3496e6737f4 1-28
+surfing/fec/rx/dispatch.ys
+  s_f49d97ace27348::t_db49304d691364 1-18
+surfing/fec/rx/fec_lane_tb.sv
+  s_f49d97ace27348::t_a2f0b07ceaef61 1-57
+surfing/fec/rx/fec_mask_dispatch.sv
+  s_f49d97ace27348::t_af44087f1b42e9 1-72
+surfing/fec/rx/fec_roundtrip_tb.sv
+  s_f49d97ace27348::t_a80f26759f1d37 1-92
+surfing/fec/rx/fec_rx.sv
+  s_f49d97ace27348::t_7fa686f5f03cb6 1-230
+surfing/fec/rx/fec_rx_key4_tb.sv
+  s_f49d97ace27348::t_75d778146880f1 1-68
+surfing/fec/rx/fec_rx_tb.sv
+  s_f49d97ace27348::t_4204dd923a5bb7 1-86
+surfing/fec/rx/key4_queue.ys
+  s_f49d97ace27348::t_88dca1f2dc43b9 1-14
+surfing/fec/rx/lane.py
+  s_f49d97ace27348::t_a600a6e722eef0 1-206
+surfing/fec/rx/projected.py
+  s_f49d97ace27348::t_a9b67cc00a338f 1-68
+surfing/fec/rx/queue.ys
+  s_f49d97ace27348::t_ddae5346a44ad3 1-5
+surfing/fec/rx/resources/fec_link.json
+  s_f49d97ace27348::t_684c15a17930ce 1-92
+surfing/fec/rx/resources/fec_link_striped.json
+  s_f49d97ace27348::t_1329047f123fda 1-48
+surfing/fec/rx/resources/fec_rx.json
+  s_f49d97ace27348::t_69b6ae8d1d26ad 1-120
+surfing/fec/rx/resources/fec_rx_key4.json
+  s_f49d97ace27348::t_57444fd79bf122 1-121
+surfing/fec/rx/roundtrip.py
+  s_f49d97ace27348::t_18202a95180b09 1-140
+surfing/fec/rx/run.py
+  s_f49d97ace27348::t_ab63f13b7cd057 1-226
+surfing/fec/sparse/control.svh
+  s_f49d97ace27348::t_ba189714ec6ea8 1-20
+surfing/fec/sparse/fec_sparse.sv
+  s_f49d97ace27348::t_408878e967ee7f 1-206
+surfing/fec/sparse/fec_sparse_tb.sv
+  s_f49d97ace27348::t_4a3a64d720bf25 1-90
+surfing/fec/sparse/prove.py
+  s_f49d97ace27348::t_af612c06107a0a 1-49
+surfing/fec/sparse/rank_check.sv
+  s_f49d97ace27348::t_c34c6b62eb49fb 1-27
+surfing/fec/sparse/resources.json
+  s_f49d97ace27348::t_da149859ace327 1-183
+surfing/fec/sparse/resources.py
+  s_f49d97ace27348::t_95144c8460ef68 1-147
+surfing/fec/sparse/run.py
+  s_f49d97ace27348::t_71cbaec9eca263 1-213
+surfing/fec/syndrome/README.md
+  s_f49d97ace27348::t_a56d84f81a822e 1-103
+surfing/fec/syndrome/generate.py
+  s_f49d97ace27348::t_99ccd754349e04 1-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "917e475ff001fbd8f48e9e60647ed2ba51660370",
+  "prompts": {},
+  "sessions": {
+    "s_f49d97ace27348": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2be1f-4247-73f0-a549-570ebc551191",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Zeb Taylor <zceboys@gmail.com>"
+    }
+  }
+}
