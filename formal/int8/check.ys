@@ -1,0 +1,16 @@
+read_verilog -sv -formal rtl/int8/int8_mul.sv rtl/int8/int8_array.sv formal/int8/check.sv
+design -save source
+
+# Check every edge from the first reset until the pipeline fills. Then
+# prove the recurrence at the end of an arbitrary six-edge window.
+prep -top int8_check -flatten
+opt -full
+sat -seq 7 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove sums_ok 1 -verify
+sat -seq 7 -prove-skip 6 -prove valid_ok 1 -prove sums_ok 1 -verify
+
+design -load source
+chparam -set MUL_CYCLES 1 int8_check
+prep -top int8_check -flatten
+opt -full
+sat -seq 6 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove sums_ok 1 -verify
+sat -seq 6 -prove-skip 5 -prove valid_ok 1 -prove sums_ok 1 -verify

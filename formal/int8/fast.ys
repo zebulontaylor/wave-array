@@ -1,0 +1,25 @@
+read_verilog -sv -formal rtl/int8/int8_fast.sv formal/int8/fast.sv
+prep -top int8_fast_check -flatten
+opt -full
+
+# Check done immediately after reset and through the full pipeline.
+sat -seq 14 -set-at 1 rst 1 -prove-skip 1 -prove done_ok 1 -verify
+
+# Thirteen edges bring the first term to the output. This window can
+# start in any state, so the recurrence covers arbitrarily long sums.
+sat -seq 14 -prove-skip 13 -prove done_ok 1 -prove sum_ok 1 -verify
+
+design -reset
+read_verilog -sv -formal -DINT8_FAST rtl/int8/int8_fast.sv rtl/int8/int8_mul.sv rtl/int8/int8_array.sv formal/int8/check.sv
+design -save source
+prep -top int8_check -flatten
+opt -full
+sat -seq 19 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -verify
+sat -seq 19 -prove-skip 18 -prove valid_ok 1 -prove sums_ok 1 -verify
+
+design -load source
+chparam -set MUL_CYCLES 1 int8_check
+prep -top int8_check -flatten
+opt -full
+sat -seq 18 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -verify
+sat -seq 18 -prove-skip 17 -prove valid_ok 1 -prove sums_ok 1 -verify
