@@ -1,0 +1,56 @@
+# Prove the original and all five variants against the same 16 partial
+# products. Each proof stage preserves the total modulo 1024. The largest
+# unsigned dot product is 900, so the captured sum is exact.
+read_verilog -sv rtl/dot4csa.sv rtl/csa_explore/dot4csa_explore.sv rtl/csa_explore/dot4csa_control.sv
+read_verilog -sv -formal <<SV
+module check #(
+    parameter bit BY_BIT = 0
+) (
+    input clk,
+    input [15:0] a, b,
+    output [3:0] first,
+    output [1:0] second,
+    output merge
+);
+    wire [9:0] sum, g0s, g0c, g1s, g1c, g2s, g2c, g3s, g3c;
+    wire [9:0] p0s, p0c, p1s, p1c;
+    candidate dut (.*);
+
+    reg [15:0] a_q, b_q;
+    reg [9:0] expected;
+    always @(posedge clk) begin
+        a_q <= a;
+        b_q <= b;
+        expected <= p0s + p0c + p1s + p1c;
+    end
+
+    wire [9:0] pp [0:3][0:3];
+    for (genvar lane = 0; lane < 4; lane++) begin
+        for (genvar j = 0; j < 4; j++) begin
+            assign pp[lane][j] =
+                (b_q[4*lane+j] ? {6'b0, a_q[4*lane +: 4]} : 10'b0) << j;
+        end
+    end
+
+    wire [9:0] total [0:3];
+    for (genvar i = 0; i < 4; i++) begin
+        if (BY_BIT) begin
+            assign total[i] = pp[0][i] + pp[1][i] + pp[2][i] + pp[3][i];
+        end else begin
+            localparam int L = 2*(i/2);
+            localparam int J = 2*(i%2);
+            assign total[i] = pp[L][J] + pp[L+1][J] + pp[L][J+1] + pp[L+1][J+1];
+        end
+    end
+
+    assign first[0] = (g0s + g0c == total[0]);
+    assign first[1] = (g1s + g1c == total[1]);
+    assign first[2] = (g2s + g2c == total[2]);
+    assign first[3] = (g3s + g3c == total[3]);
+    assign second[0] = (p0s + p0c == g0s + g0c + g1s + g1c);
+    assign second[1] = (p1s + p1c == g2s + g2c + g3s + g3c);
+    assign merge = (sum == expected);
+endmodule
+SV
+design -save sources
+tcl formal/csa_explore/prove.tcl

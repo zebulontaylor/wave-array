@@ -1,0 +1,33 @@
+# 1. Prove the fast 16-bit 3:2 CSA accumulator (11-bit term) from arbitrary state.
+read_verilog -sv -formal rtl/ws4/ws4_macro.sv formal/ws4/check_macro.sv
+prep -top ws4_fast_csa_check -flatten
+opt -full
+sat -seq 6 -set-at 1 rst 1 -prove-skip 1 -prove acc_ok 1 -verify
+
+# 2. Prove the 5-stage 2-bit pair adder (all 2^20 inputs).
+design -reset
+read_verilog -sv -formal rtl/ws4/ws4_macro.sv formal/ws4/check_macro.sv
+prep -top ws8_pair_add_check -flatten
+opt -full
+sat -seq 6 -prove-skip 5 -prove add_ok 1 -verify
+
+# 3. Prove 4x4 ws4_macro_array at DOT_CYCLES = 2 and DOT_CYCLES = 3.
+design -reset
+read_verilog -sv -formal rtl/ws4/ws4_macro.sv formal/ws4/check_macro.sv
+design -save ws_macro_src
+prep -top ws4_macro_array_check -flatten
+opt -full
+sat -seq 19 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove col_ok 1 -prove sum_ok 1 -prove east_ok 1 -verify
+
+design -load ws_macro_src
+chparam -set DOT_CYCLES 3 ws4_macro_array_check
+prep -top ws4_macro_array_check -flatten
+opt -full
+sat -seq 20 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove col_ok 1 -prove sum_ok 1 -prove east_ok 1 -verify
+
+# 4. Prove 8x8 ws8_macro_array at DOT_CYCLES = 3 (control, 8-row weight chaining, 8-col drain).
+design -load ws_macro_src
+chparam -set DOT_CYCLES 3 ws8_macro_array_check
+prep -top ws8_macro_array_check -flatten
+opt -full
+sat -seq 25 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove col_ok 1 -prove sum_ok 1 -prove east_ok 1 -verify

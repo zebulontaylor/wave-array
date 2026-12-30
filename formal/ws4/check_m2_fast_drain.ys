@@ -1,0 +1,6 @@
+read_verilog -sv rtl/ws4/ws4_macro.sv rtl/ws4/ws4_m2_fast_shell.sv formal/ws4/check_m2_fast_drain.sv
+prep -top check_m2_fast_drain -flatten
+opt
+# One reset clears the valid pipelines. Leave subsequent resets, load requests
+# and all carry-save inputs unconstrained, including overlapping snapshots.
+sat -seq 1 -tempinduct -initsteps 13 -maxsteps 14 -set-at 1 rst 1 -prove ok 1 -verify

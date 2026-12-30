@@ -22,6 +22,39 @@ Here `k` is the launch edge. The data paths have no reset, enable or bypass. The
 
 Use the default RTL for simulation. The [SKY130 mapper](../wave-physical/scripts/screen.py) defines `SKY130_COMPACT` for the single kernel. That implementation shares the first XOR between sum and carry and connects late operands to the third input. The [mapped equivalence check](../wave-physical/equiv/tile.py) compares the cell logic with the default RTL.
 
+## Weight-stationary array
+
+[`ws4_array`](rtl/ws4/ws4_array.sv) has 16 processing elements (PEs).
+Each PE holds a 4-bit weight, multiplies it by an unsigned 4-bit activation
+and adds the product to its column's partial sum. Set `PE_GROUP` to choose
+where data crosses a register. Inside each square group the arithmetic
+is combinational. Weight storage stays local to each PE.
+
+| `PE_GROUP` | Physical variant | Boundary registers | Dot capture | First output |
+| ---: | --- | --- | ---: | ---: |
+| 1 | `group1` | Every PE | 7 cycles | 12 cycles |
+| 2 | `group2` | Each 2×2 block | 3 cycles | 8 cycles |
+| 4 | `group4` | Outer 4×4 edges | 1 cycle | 6 cycles |
+
+For example, `ws4_array #(.PE_GROUP(2))` has two groups per side. The
+upper-left group starts at launch, the upper-right and lower-left groups
+start one clock later, and the lower-right group starts two clocks later.
+The mesh delays the left columns' results one clock to align the four dots.
+The default `PE_GROUP=0` selects the column-dot design, where `DOT_CYCLES`
+sets the latency. Its single-cycle `pipe1` implementation uses the compact
+dot circuit. See the [routed comparison](../wave-lab/reports/ws4/README.md).
+
+Assert `rst` on a rising edge to flush pending results. Load four rows,
+bottom first, by asserting `w_load` with weight column `c` in
+`w_in[4*c +: 4]`. A concurrent launch uses the shifted weights.
+Each `in_valid` edge accepts all four activations, with row `r` in
+`a[4*r +: 4]`. The separate `a_east` register always samples `a`.
+Mark the first and last valid launches of a matrix with `in_first` and
+`in_last`. Space valid last launches at least four clocks apart so the
+shared drain can emit all four columns. The table counts from that last
+launch to `out_valid` for column 0. Columns 1–3 follow on successive
+clocks. Each `out_sum` is the column total modulo 65,536.
+
 ## Smaller kernels
 
 [`parity_pipe` and `parity_wave`](rtl/parity.sv) provide a timing control with a balanced XOR tree. Both register `data[63:0]`, reduce eight bytes to eight parity bits, then reduce those bits to the registered output `result`. Only `parity_pipe` registers the intermediate bits.

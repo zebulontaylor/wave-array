@@ -1,0 +1,38 @@
+# 1. Prove the 16-bit 3:2 Carry-Save accumulator equivalence from arbitrary state.
+read_verilog -sv -formal rtl/ws4/ws4_array.sv formal/ws4/check.sv
+prep -top ws4_csa_check -flatten
+opt -full
+sat -seq 6 -set-at 1 rst 1 -prove-skip 1 -prove acc_ok 1 -verify
+
+# 2. Single-cycle dot. After reset, four weight shifts and four launches can
+# produce the first checked column at step 15. Leave all inputs free after reset.
+design -reset
+read_verilog -sv -formal rtl/ws4/ws4_array.sv formal/ws4/check.sv
+design -save ws4_src
+chparam -set DOT_CYCLES 1 ws4_array_check
+prep -top ws4_array_check -flatten
+opt -full
+sat -seq 15 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove col_ok 1 -prove sum_ok 1 -prove east_ok 1 -verify
+
+# Check the entire drain for four maximum dots. All four sums must be 3600
+# on steps 15 through 18, including the last column.
+sat -seq 18 -set rst 0 -set-at 1 rst 1 -set w_in 65535 -set a 65535 \
+    -set w_load 0 -set-at 2 w_load 1 -set-at 3 w_load 1 -set-at 4 w_load 1 -set-at 5 w_load 1 \
+    -set in_valid 0 -set-at 5 in_valid 1 -set-at 6 in_valid 1 -set-at 7 in_valid 1 -set-at 8 in_valid 1 \
+    -set in_first 0 -set-at 5 in_first 1 -set in_last 0 -set-at 8 in_last 1 \
+    -prove-skip 14 -prove out_valid 1 -prove out_sum 3600 -prove col_ok 1 -verify
+
+# 3. Two-cycle dot (surfing and pipe2 latency).
+design -load ws4_src
+prep -top ws4_array_check -flatten
+opt -full
+# Reset on step 1, then allow arbitrary weight loads, bubbles and last tags.
+# The checker requires at least four edges between valid last tags.
+sat -seq 14 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove col_ok 1 -prove sum_ok 1 -prove east_ok 1 -verify
+
+# 4. Four-cycle dot (pipe4 latency).
+design -load ws4_src
+chparam -set DOT_CYCLES 4 ws4_array_check
+prep -top ws4_array_check -flatten
+opt -full
+sat -seq 16 -set-at 1 rst 1 -prove-skip 1 -prove valid_ok 1 -prove col_ok 1 -prove sum_ok 1 -prove east_ok 1 -verify

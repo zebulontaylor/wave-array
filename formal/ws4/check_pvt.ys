@@ -1,0 +1,11 @@
+# Prove ws4_pvt_macro 3-slot capture & reset protocol against golden ws4_dot_macro (DOT_CYCLES=3).
+# Hold rst=1 and load 4 weight nibbles (steps 1..4), then stream arbitrary activations and weight loads (steps 5..14).
+read_verilog -sv -formal rtl/ws4/ws4_macro.sv rtl/ws4/ws4_pvt_macro.sv formal/ws4/check_pvt.sv
+prep -top ws4_pvt_macro_check -flatten
+opt -full
+sat -seq 14 \
+    -set-at 1 rst 1 -set-at 2 rst 1 -set-at 3 rst 1 -set-at 4 rst 1 \
+    -set-at 1 w_load 1 -set-at 2 w_load 1 -set-at 3 w_load 1 -set-at 4 w_load 1 \
+    -set-at 5 rst 0 -set-at 6 rst 0 -set-at 7 rst 0 -set-at 8 rst 0 -set-at 9 rst 0 \
+    -set-at 10 rst 0 -set-at 11 rst 0 -set-at 12 rst 0 -set-at 13 rst 0 -set-at 14 rst 0 \
+    -prove-skip 4 -prove wout_ok 1 -prove dot_ok 1 -verify
