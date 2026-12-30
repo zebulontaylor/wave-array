@@ -1,16 +1,18 @@
-read_verilog -sv -formal elastic/wave_boundary.sv elastic/boundary_check.sv
+read_verilog -sv -formal elastic/boundary_check.sv elastic/wave_boundary.sv
 design -save source
 
 # Two-cycle capture contract.
 prep -top boundary_check -flatten
+chformal -lower
 memory_map
 opt
-sat -seq 16 -set-at 1 rst 1 -prove correct 1 -verify -show-inputs -show-outputs
+sat -seq 16 -set-at 1 rst 1 -prove-asserts -prove correct 1 -verify -show-inputs -show-outputs
 
 # One-cycle capture in zero-delay wave RTL.
 design -load source
 chparam -set K 1 boundary_check
 prep -top boundary_check -flatten
+chformal -lower
 memory_map
 opt
-sat -seq 16 -set-at 1 rst 1 -prove correct 1 -verify -show-inputs -show-outputs
+sat -seq 16 -set-at 1 rst 1 -prove-asserts -prove correct 1 -verify -show-inputs -show-outputs

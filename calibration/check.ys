@@ -1,0 +1,25 @@
+read_verilog -formal -sv calibration/wave_clock.sv calibration/clock_check.sv
+design -save source
+prep -top clock_check -flatten
+chformal -lower
+memory_map
+opt
+sat -seq 64 -set-at 1 rst 1 -prove-asserts -verify -show-inputs -show-outputs
+
+# With a responsive source and valid probe pairs, a request is mandatory
+# after the 26th reference edge out of reset. Unused tap values remain free.
+sat -seq 28 -set rst 0 -set-at 1 rst 1 -set drained 1 -set clk_locked 0 \
+    -set-at 10 taps 0 -set-at 14 taps 3 -set-at 18 taps 3 -set-at 22 taps 0 -set-at 26 taps 0 \
+    -prove-skip 27 -prove clk_req 1 -prove clk_code 1 -verify
+sat -seq 28 -set rst 0 -set-at 1 rst 1 -set drained 1 -set clk_locked 0 \
+    -set-at 10 taps 0 -set-at 14 taps 1 -set-at 18 taps 3 -set-at 22 taps 2 -set-at 26 taps 0 \
+    -prove-skip 27 -prove clk_req 1 -prove clk_code 2 -verify
+sat -seq 28 -set rst 0 -set-at 1 rst 1 -set drained 1 -set clk_locked 0 \
+    -set-at 10 taps 0 -set-at 14 taps 0 -set-at 18 taps 3 -set-at 22 taps 3 -set-at 26 taps 0 \
+    -prove-skip 27 -prove clk_req 1 -prove clk_code 3 -verify
+
+design -load source
+prep -top bridge_check -flatten
+chformal -lower
+opt
+sat -seq 16 -set-at 1 rst 1 -prove-asserts -verify -show-inputs -show-outputs

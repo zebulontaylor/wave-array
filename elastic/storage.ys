@@ -1,0 +1,12 @@
+# Count bit-level storage after flattening shared tile inputs and pruning unused validity.
+read_verilog -sv rtl/dot4.sv rtl/dot4_tile.sv elastic/wave_boundary.sv elastic/elastic_tile.sv
+design -save source
+
+chparam -set PIPELINED 0 elastic_tile
+synth -flatten -noabc -top elastic_tile
+stat
+
+design -load source
+chparam -set PIPELINED 1 elastic_tile
+synth -flatten -noabc -top elastic_tile
+stat

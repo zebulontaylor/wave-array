@@ -1,0 +1,30 @@
+read_verilog -formal -sv pvt_decode.sv wave_clock_pvt.sv formal.sv
+prep -top pvt_check -flatten
+chformal -lower
+opt
+
+# Reset once and keep the source parked. All readings are arbitrary.
+# After 69 reference edges every history must request its code or fault.
+sat -seq 71 -set rst 0 -set-at 1 rst 1 -set clk_locked 0 -set drained 1 \
+    -prove-skip 70 -prove correct_decision 1 -verify -show-inputs -show-outputs
+
+# Reset, taps and acknowledgment inputs can all change after the first edge.
+sat -seq 90 -set-at 1 rst 1 -prove-asserts -verify -show-inputs -show-outputs
+
+# After any successful first request, lock the source, pulse recalibrate
+# immediately on run, then acknowledge busy, drain and release. The second
+# history may select any new code or fail independently of the first one.
+sat -seq 150 -set rst 0 -set-at 1 rst 1 -set-at 71 clk_req 1 \
+    -set clk_locked 0 -set-at 71 clk_locked 1 -set-at 72 clk_locked 1 \
+    -set-at 73 clk_locked 1 -set-at 74 clk_locked 1 -set-at 75 clk_locked 1 \
+    -set-at 76 clk_locked 1 -set-at 77 clk_locked 1 -set-at 78 clk_locked 1 \
+    -set-at 79 clk_locked 1 -set-at 80 clk_locked 1 -set-at 75 recalibrate 1 \
+    -set drained 1 -set-at 75 drained 0 -set-at 76 drained 0 -set-at 77 drained 0 \
+    -prove-skip 149 -prove correct_decision 1 -verify -show-inputs -show-outputs
+
+# Even duplicate signatures with different codes must never authorize a preset.
+design -reset
+read_verilog -formal -sv pvt_decode.sv
+chparam -set PRESETS 40'h1111121111 pvt_decode
+prep -top pvt_decode
+sat -seq 14 -set-at 1 clear 1 -prove-skip 1 -prove code 0 -verify

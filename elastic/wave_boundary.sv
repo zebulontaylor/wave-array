@@ -63,4 +63,26 @@ module wave_boundary #(
                 head <= advance(head);
         end
     end
+
+`ifdef FORMAL
+    logic [DEPTH-1:0] draining;
+    always_ff @(posedge clk) begin
+        if (rst)
+            draining <= '0;
+        else
+            draining <= {draining[DEPTH-2:0], out_ready && !launch};
+    end
+
+    // A return spends an existing reservation, even when the consumer stalls.
+    always_comb begin
+        if (!rst) begin
+            assert (reserved <= DEPTH);
+            assert (reserved == queued + $countones(pending));
+            assert (head < DEPTH && tail < DEPTH);
+            assert (!push || queued < DEPTH);
+            assert (!pop || queued != 0);
+            assert (!(&draining) || reserved == 0);
+        end
+    end
+`endif
 endmodule

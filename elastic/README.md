@@ -15,26 +15,16 @@ Set `WIDTH` to the result width and `K` to the positive number of cycles from op
 | `n+K+1` | 3 | The FIFO samples `result`. The word becomes valid after this edge. |
 | `n+K+2` | 4 | The consumer can transfer the word. |
 
-Here is the connection for the [registered tile](../rtl/dot4_tile.sv) in a module with the same clock and reset.
+Use [`elastic_tile`](elastic_tile.sv) for a [2×2 tile](../rtl/dot4_tile.sv) with ready/valid ports. Drive `rows` and `cols` as in the [streaming tile](../README.md#streaming-tile) and read `sums` on output transfers. The wrapper selects the capture latency from `PIPELINED`. The boundary shifts `launch` to schedule FIFO writes, so it needs no separate tile validity signal.
 
-```systemverilog
-logic launch, tile_valid;
-logic [39:0] sums;
+| `PIPELINED` | Capture latency `K` | First transfer | Slots | FIFO bits | Control bits | Tile bits |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `1` (default) | 2 | `n+4` | 5 | 200 | 18 | 232 |
+| `0` (zero-delay RTL) | 1 | `n+3` | 4 | 160 | 14 | 104 |
 
-dot4_tile #(.PIPELINED(1'b1)) tile (
-    .clk, .rst, .in_valid(launch), .rows, .cols,
-    .out_valid(tile_valid), .sums
-);
+[Flattened synthesis](storage.ys) shares input registers across rows and columns. Tile storage includes 64 input bits, 40 sum bits and, for the registered kernel, 128 product bits. The RTL tracks two pointers, two counters and `K+1` pending bits. The control counts also include a copy of the FIFO read address that Yosys retains before technology mapping (two bits for `K=1`, three for `K=2`).
 
-wave_boundary #(.WIDTH(40), .K(2)) boundary (
-    .clk, .rst, .in_valid, .in_ready, .launch, .result(sums),
-    .out_valid, .out_ready, .out_data
-);
-```
-
-The boundary tracks validity internally. In this example, `tile_valid` marks the same FIFO write as `pending[K]` outside reset. For `PIPELINED=0` in zero-delay RTL, use `K=1`. Only use `K=2` with a physical wave kernel if timing establishes two-cycle capture. Set the tile's `VALID_LATENCY` to match. Changing either parameter alone leaves the data path unchanged.
-
-Keep the kernel's capture register ahead of the FIFO. If that register uses a shifted capture clock, check setup and hold from capture to the FIFO write edge. If an extra register is needed to realign the result, include that cycle in `K` and delay any associated tags by the same amount.
+The wrapper uses the registered kernel for two-cycle capture. Before connecting a physical wave kernel with `K=2`, verify the capture edge with timing analysis and a timed test. Keep the kernel's capture register ahead of the FIFO. If that register uses a shifted capture clock, check setup and hold from capture to the FIFO write edge. If an extra register is needed to realign the result, include that cycle in `K` and delay any associated tags by the same amount.
 
 ## What happens during a stall
 
@@ -48,6 +38,14 @@ From `wave-array/`, run
 
 ```sh
 yosys -s elastic/check.ys
+yosys -s elastic/storage.ys
+../wave-lab/scripts/cae.sh wave-array-elastic
 ```
 
-Expect two `SUCCESS!` lines, for `K=2` and `K=1`. Each SAT proof covers 16 steps with reset asserted at step one. Later resets, input validity, two-bit tokens and downstream readiness are unconstrained. The [reference queue](boundary_check.sv) stores tokens at acceptance and counts down to their earliest transfer. Comparing readiness, launch, validity and every valid output checks saturation, order, missing or repeated words, stall stability and flushing within the bound. The proofs assume a fixed-latency kernel and do not check arithmetic, physical timing or eventual progress under indefinite stalls.
+Expect two `SUCCESS!` lines, for `K=2` and `K=1`. Each SAT proof covers 16 steps with reset asserted at step one. Later resets, input validity, two-bit tokens and downstream readiness are unconstrained. The [reference queue](boundary_check.sv) stores tokens at acceptance and counts down to their earliest transfer. Comparing readiness, launch, validity and every valid output checks saturation, order, missing or repeated words, stall stability and flushing within the bound.
+
+The boundary also checks that the read and write pointers stay in range, every return has space, and the reservation count equals queued plus pending work. After `K+3` consecutive edges with `out_ready` high and no launches, all reservations must be clear. The proofs assume a fixed-latency kernel and do not check arithmetic, physical timing or eventual progress under indefinite stalls.
+
+In the final `stat` report for each configuration, `$_DFFE_PP_` counts FIFO bits, `$_DFF_P_` counts tile bits and both synchronous-reset cell types count control bits.
+
+The [CAE testbench](elastic_tile_tb.sv) computes the four expected sums at acceptance and compares all 40 bits on every valid cycle, including stalls. It exercises 64 consecutive launches, two launches followed by a 32-cycle stall, a full queue with a waiting offer, reset with queued and pending work, and 1,024 cycles of deterministic traffic. At full capacity the first dequeue leaves `in_ready` low on that edge and restores it on the next. After the final drain, delivered and reset-discarded counts must add up to the accepted count. Look for `PASS elastic_tile_tb` in `build/vcs/run.*/summary.log`.
