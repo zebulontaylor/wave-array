@@ -1,0 +1,14 @@
+read_verilog -sv -noautowire surfing/fec/key/fec_key.sv surfing/fec/key/interleaved/fec_key4.sv
+proc
+opt_clean
+cd fec_key4
+rename raw2[0] isolated
+expose -input w:isolated
+expose w:reduced
+cd ..
+read_verilog -sv -noautowire surfing/fec/key/interleaved/product.sv
+hierarchy -check -top key4_product_check
+prep -top key4_product_check -flatten
+opt -full
+check -assert
+sat -prove mismatch 0 -verify -show-inputs -show-outputs

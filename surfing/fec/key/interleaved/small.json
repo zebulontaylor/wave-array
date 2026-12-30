@@ -1,0 +1,108 @@
+{
+  "parent_sha256": "b71e9342845175b14ea43a521eff99d2a592df856805df08351f08f19066ae88",
+  "source_sha256": "6bdc8b2a5fd3c0ee12d86fbf38bed41cea7b822ec208d24b4945e6974a31ae0a",
+  "changed_cell": "_19951_",
+  "old_type": "clkbuf_1",
+  "new_type": "buf_2",
+  "corners": {
+    "tt_025C_1v80": {
+      "area_um2": 255935.4624,
+      "flops": 7405,
+      "paths": {
+        "D_min": {
+          "start": "samples2[0]",
+          "end": "samples3[0]",
+          "hold_slack_ps": 300.796
+        },
+        "D_max": {
+          "start": "bank[0].mul.b[9]",
+          "end": "raw2[8][17]",
+          "setup_ps": 1503.067
+        },
+        "DE_min": {
+          "start": "finish3",
+          "end": "evaluator[147]",
+          "hold_slack_ps": 790.057
+        },
+        "DE_max": {
+          "start": "available",
+          "end": "skew[0]",
+          "setup_ps": 1402.345
+        }
+      },
+      "pulse_min_ps": 866,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0
+      },
+      "mapped_sha256": "26af69aece35699cbe62761beaf0118e34ae1d5276ae96f870e1be3036dedeca"
+    },
+    "ff_n40C_1v95": {
+      "area_um2": 255935.4624,
+      "flops": 7405,
+      "paths": {
+        "D_min": {
+          "start": "samples2[0]",
+          "end": "samples3[0]",
+          "hold_slack_ps": 180.355
+        },
+        "D_max": {
+          "start": "bank[0].mul.b[9]",
+          "end": "raw2[8][17]",
+          "setup_ps": 972.806
+        },
+        "DE_min": {
+          "start": "finish3",
+          "end": "evaluator[147]",
+          "hold_slack_ps": 495.139
+        },
+        "DE_max": {
+          "start": "available",
+          "end": "skew[0]",
+          "setup_ps": 813.638
+        }
+      },
+      "pulse_min_ps": 372,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0
+      },
+      "mapped_sha256": "26af69aece35699cbe62761beaf0118e34ae1d5276ae96f870e1be3036dedeca"
+    },
+    "ss_n40C_1v40": {
+      "area_um2": 255935.4624,
+      "flops": 7405,
+      "paths": {
+        "D_min": {
+          "start": "samples2[0]",
+          "end": "samples3[0]",
+          "hold_slack_ps": 1115.056
+        },
+        "D_max": {
+          "start": "update0",
+          "end": "samples1[390]",
+          "setup_ps": 6677.194
+        },
+        "DE_min": {
+          "start": "finish3",
+          "end": "evaluator[147]",
+          "hold_slack_ps": 2668.486
+        },
+        "DE_max": {
+          "start": "available",
+          "end": "skew[0]",
+          "setup_ps": 4711.214
+        }
+      },
+      "pulse_min_ps": 3561,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0
+      },
+      "mapped_sha256": "26af69aece35699cbe62761beaf0118e34ae1d5276ae96f870e1be3036dedeca"
+    }
+  }
+}

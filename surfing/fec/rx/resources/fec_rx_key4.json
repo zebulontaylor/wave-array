@@ -1,0 +1,121 @@
+{
+  "compact": {
+    "cells": {
+      "$_AND_": 8917,
+      "$_DFFE_PP_": 1254,
+      "$_DFF_P_": 11476,
+      "$_MUX_": 4206,
+      "$_NOT_": 155,
+      "$_OR_": 734,
+      "$_SDFFE_PP0P_": 135,
+      "$_SDFF_PN0_": 80,
+      "$_SDFF_PP0_": 799,
+      "$_SDFF_PP1_": 5,
+      "$_XOR_": 27907,
+      "flops": 13749,
+      "logic_cells": 41919,
+      "memory_arrays": 8,
+      "memory_bits": 58726
+    },
+    "commands": [
+      "read_verilog -sv build/fec/syndrome/fec8x30.sv build/fec/syndrome/fec_stream.sv build/fec/eval/fec_chien.sv build/fec/eval/fec_eval.sv build/fec/eval/fec_eval_local.sv surfing/fec/key/interleaved/fec_key4.sv surfing/fec/rx/fec_mask_dispatch.sv build/fec/rx_key4/fec_rx_key4.sv",
+      "chparam -set SLOTS 7 -set COMPACT 1 -set PIPELINED 0 fec_rx_key4",
+      "synth -top fec_rx_key4 -run begin:fine",
+      "opt -fast -full",
+      "techmap",
+      "opt -fast",
+      "check -assert"
+    ],
+    "sources": {
+      "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "build/fec/eval/fec_eval_local.sv": "77cde4bbd18e444cd445c40e9a753666da28c2ba744d910e987feb8c602c0176",
+      "build/fec/rx_key4/fec_rx_key4.sv": "9b845ef4d2e1b46058a9e3e62ebb570ac087e34db1702b23fda860621b32ad47",
+      "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+      "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+      "surfing/fec/key/interleaved/fec_key4.sv": "41b3686897434bc593eeb88b39b65d6282db386ea22888c2c70b5374545cebd1",
+      "surfing/fec/rx/fec_mask_dispatch.sv": "a389f790f50d7bf8abcd7372af2756f1bb2c0941634f02d3fa1ddb05b15008e9"
+    },
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)"
+  },
+  "full": {
+    "cells": {
+      "$_AND_": 8884,
+      "$_DFFE_PP_": 1254,
+      "$_DFF_P_": 11476,
+      "$_MUX_": 4174,
+      "$_NOT_": 129,
+      "$_OR_": 696,
+      "$_SDFFE_PP0P_": 107,
+      "$_SDFF_PN0_": 80,
+      "$_SDFF_PP0_": 799,
+      "$_SDFF_PP1_": 5,
+      "$_XOR_": 27879,
+      "flops": 13721,
+      "logic_cells": 41762,
+      "memory_arrays": 7,
+      "memory_bits": 78316
+    },
+    "commands": [
+      "read_verilog -sv build/fec/syndrome/fec8x30.sv build/fec/syndrome/fec_stream.sv build/fec/eval/fec_chien.sv build/fec/eval/fec_eval.sv build/fec/eval/fec_eval_local.sv surfing/fec/key/interleaved/fec_key4.sv surfing/fec/rx/fec_mask_dispatch.sv build/fec/rx_key4/fec_rx_key4.sv",
+      "chparam -set SLOTS 7 -set COMPACT 0 -set PIPELINED 0 fec_rx_key4",
+      "synth -top fec_rx_key4 -run begin:fine",
+      "opt -fast -full",
+      "techmap",
+      "opt -fast",
+      "check -assert"
+    ],
+    "sources": {
+      "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "build/fec/eval/fec_eval_local.sv": "77cde4bbd18e444cd445c40e9a753666da28c2ba744d910e987feb8c602c0176",
+      "build/fec/rx_key4/fec_rx_key4.sv": "9b845ef4d2e1b46058a9e3e62ebb570ac087e34db1702b23fda860621b32ad47",
+      "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+      "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+      "surfing/fec/key/interleaved/fec_key4.sv": "41b3686897434bc593eeb88b39b65d6282db386ea22888c2c70b5374545cebd1",
+      "surfing/fec/rx/fec_mask_dispatch.sv": "a389f790f50d7bf8abcd7372af2756f1bb2c0941634f02d3fa1ddb05b15008e9"
+    },
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)"
+  },
+  "retimed": {
+    "cells": {
+      "$_AND_": 8917,
+      "$_DFFE_PP_": 1234,
+      "$_DFF_P_": 15601,
+      "$_MUX_": 4496,
+      "$_NOT_": 147,
+      "$_OR_": 722,
+      "$_SDFFCE_PP0P_": 19,
+      "$_SDFFCE_PP1P_": 1,
+      "$_SDFFE_PP0P_": 132,
+      "$_SDFF_PN0_": 80,
+      "$_SDFF_PP0_": 822,
+      "$_SDFF_PP1_": 7,
+      "$_XOR_": 27525,
+      "flops": 17896,
+      "logic_cells": 41807,
+      "memory_arrays": 8,
+      "memory_bits": 64784
+    },
+    "commands": [
+      "read_verilog -sv build/fec/syndrome/fec8x30.sv build/fec/syndrome/fec_stream.sv build/fec/eval/fec_chien.sv build/fec/eval/fec_eval.sv build/fec/eval/fec_eval_local.sv surfing/fec/key/interleaved/fec_key4.sv surfing/fec/rx/fec_mask_dispatch.sv build/fec/rx_key4/fec_rx_key4.sv",
+      "chparam -set SLOTS 8 -set COMPACT 1 -set PIPELINED 1 fec_rx_key4",
+      "synth -top fec_rx_key4 -run begin:fine",
+      "opt -fast -full",
+      "techmap",
+      "opt -fast",
+      "check -assert"
+    ],
+    "sources": {
+      "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "build/fec/eval/fec_eval_local.sv": "77cde4bbd18e444cd445c40e9a753666da28c2ba744d910e987feb8c602c0176",
+      "build/fec/rx_key4/fec_rx_key4.sv": "9b845ef4d2e1b46058a9e3e62ebb570ac087e34db1702b23fda860621b32ad47",
+      "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+      "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+      "surfing/fec/key/interleaved/fec_key4.sv": "41b3686897434bc593eeb88b39b65d6282db386ea22888c2c70b5374545cebd1",
+      "surfing/fec/rx/fec_mask_dispatch.sv": "a389f790f50d7bf8abcd7372af2756f1bb2c0941634f02d3fa1ddb05b15008e9"
+    },
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)"
+  }
+}

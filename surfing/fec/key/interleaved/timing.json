@@ -1,0 +1,206 @@
+{
+  "target_ps": 1505.88,
+  "guard_ps": 20,
+  "sources": {
+    "interleaved/fec_key4.sv": "41b3686897434bc593eeb88b39b65d6282db386ea22888c2c70b5374545cebd1",
+    "interleaved/timing.py": "aaacd59771398522a3d01c514d2efbca563fb7f46a4e3d336db3bcf4e751bdb8",
+    "timing.py": "31b5603658313557c62f26a6915e9ea0d94130d8fcff6cb77969f2851db004d5",
+    "measure.tcl": "3c0b4c9c5d81bb96fb565ad94d28a0c3cac59aabeff9dc613f8ecfadaad34be2"
+  },
+  "libraries": {
+    "sky130_fd_sc_hd__tt_025C_1v80.lib": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8",
+    "sky130_fd_sc_hd__ff_n40C_1v95.lib": "3924c861014075fd5bcd9807317a895bf39419a86213154e02818d0d629f9336",
+    "sky130_fd_sc_hd__ss_n40C_1v40.lib": "bbc8d07174ef50a2734607df0ea0d1c64236f32d2e0bd4cb55a3a4640204ff46"
+  },
+  "edits": {
+    "drivers": 14,
+    "loads": [
+      1578,
+      1401,
+      621,
+      310,
+      310,
+      310,
+      310,
+      310,
+      310,
+      310,
+      310,
+      310,
+      310,
+      330
+    ],
+    "tree_buffers": 1178,
+    "branch_limit": 7,
+    "enable_buffers": 91
+  },
+  "sized": {
+    "area_um2": 255251.056,
+    "flops": 7405,
+    "paths": {
+      "D_min": {
+        "start": "samples2[0]",
+        "end": "samples3[0]",
+        "hold_slack_ps": 300.796
+      },
+      "D_max": {
+        "start": "finish3",
+        "end": "valid0",
+        "setup_ps": 8908.35
+      },
+      "DE_min": {
+        "start": "finish3",
+        "end": "out_tag[0]",
+        "hold_slack_ps": 4811.527
+      },
+      "DE_max": {
+        "start": "finish3",
+        "end": "out_tag[0]",
+        "setup_ps": 8135.324
+      }
+    },
+    "pulse_min_ps": 866,
+    "violations": {
+      "max_slew": 639,
+      "max_capacitance": 2,
+      "max_fanout": 0
+    },
+    "mapped_sha256": "ded6ef4cca17d8397df404a03d22657bfe67195ffece2933e082bbb0d0cab622"
+  },
+  "buffered": {
+    "area_um2": 255934.2112,
+    "flops": 7405,
+    "paths": {
+      "D_min": {
+        "start": "samples2[0]",
+        "end": "samples3[0]",
+        "hold_slack_ps": 300.796
+      },
+      "D_max": {
+        "start": "bank[0].mul.b[9]",
+        "end": "raw2[18][17]",
+        "setup_ps": 1509.471
+      },
+      "DE_min": {
+        "start": "finish3",
+        "end": "evaluator[147]",
+        "hold_slack_ps": 790.057
+      },
+      "DE_max": {
+        "start": "available",
+        "end": "skew[0]",
+        "setup_ps": 1402.345
+      }
+    },
+    "pulse_min_ps": 866,
+    "violations": {
+      "max_slew": 0,
+      "max_capacitance": 0,
+      "max_fanout": 0
+    },
+    "mapped_sha256": "cf9f31295d3a0f168400b171ec72000d96718e6081880f8717dba07dcaee27d9"
+  },
+  "corners": {
+    "tt_025C_1v80": {
+      "area_um2": 260855.1808,
+      "flops": 7405,
+      "paths": {
+        "D_min": {
+          "start": "update1",
+          "end": "update2",
+          "hold_slack_ps": 300.202
+        },
+        "D_max": {
+          "start": "bank[0].mul.b[4]",
+          "end": "raw2[5][9]",
+          "setup_ps": 1400.716
+        },
+        "DE_min": {
+          "start": "finish3",
+          "end": "evaluator[147]",
+          "hold_slack_ps": 790.057
+        },
+        "DE_max": {
+          "start": "available",
+          "end": "skew[0]",
+          "setup_ps": 1402.345
+        }
+      },
+      "pulse_min_ps": 866,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0
+      },
+      "mapped_sha256": "8d43ad76d2721224cd0c339cd0a822551939b9553594aa8c75fae527753fbb2c"
+    },
+    "ff_n40C_1v95": {
+      "area_um2": 260855.1808,
+      "flops": 7405,
+      "paths": {
+        "D_min": {
+          "start": "update1",
+          "end": "update2",
+          "hold_slack_ps": 178.944
+        },
+        "D_max": {
+          "start": "bank[0].mul.b[4]",
+          "end": "raw2[5][9]",
+          "setup_ps": 894.752
+        },
+        "DE_min": {
+          "start": "finish3",
+          "end": "evaluator[147]",
+          "hold_slack_ps": 495.139
+        },
+        "DE_max": {
+          "start": "available",
+          "end": "skew[0]",
+          "setup_ps": 813.638
+        }
+      },
+      "pulse_min_ps": 372,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0
+      },
+      "mapped_sha256": "8d43ad76d2721224cd0c339cd0a822551939b9553594aa8c75fae527753fbb2c"
+    },
+    "ss_n40C_1v40": {
+      "area_um2": 260855.1808,
+      "flops": 7405,
+      "paths": {
+        "D_min": {
+          "start": "update1",
+          "end": "update2",
+          "hold_slack_ps": 1078.702
+        },
+        "D_max": {
+          "start": "samples0[94]",
+          "end": "dot1[6][9]",
+          "setup_ps": 5970.515
+        },
+        "DE_min": {
+          "start": "finish3",
+          "end": "evaluator[147]",
+          "hold_slack_ps": 2668.486
+        },
+        "DE_max": {
+          "start": "available",
+          "end": "skew[0]",
+          "setup_ps": 4711.214
+        }
+      },
+      "pulse_min_ps": 3561,
+      "violations": {
+        "max_slew": 0,
+        "max_capacitance": 0,
+        "max_fanout": 0
+      },
+      "mapped_sha256": "8d43ad76d2721224cd0c339cd0a822551939b9553594aa8c75fae527753fbb2c"
+    }
+  },
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)",
+  "sta": "OpenSTA 2.7.0 9c9b5659d6 Copyright (c) 2025, Parallax Software, Inc."
+}

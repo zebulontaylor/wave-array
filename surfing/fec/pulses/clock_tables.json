@@ -1,0 +1,64 @@
+{
+  "clkinv_4": {
+    "cell_fall": [
+      27,
+      65
+    ],
+    "cell_rise": [
+      25,
+      67
+    ],
+    "fall_transition": [
+      19,
+      47
+    ],
+    "input_slew_ps": [
+      10,
+      60
+    ],
+    "load_ff": [
+      6,
+      20
+    ],
+    "rise_transition": [
+      19,
+      48
+    ]
+  },
+  "dfxtp_1": {
+    "cell_fall": [
+      268,
+      311
+    ],
+    "cell_rise": [
+      273,
+      327
+    ],
+    "fall_transition": [
+      19,
+      42
+    ],
+    "input_slew_ps": [
+      10,
+      60
+    ],
+    "load_ff": [
+      1,
+      6
+    ],
+    "rise_transition": [
+      27,
+      71
+    ]
+  },
+  "file": "sky130_fd_sc_hd__tt_025C_1v80.lib",
+  "retime": {
+    "clock_slew": 60,
+    "data_slew": 140,
+    "high": 263,
+    "hold": 27,
+    "low": 299,
+    "setup": 195
+  },
+  "sha256": "92eb4e93a3d4c2563018ac81cdec2f02fdeaced9b39337ed5c141fa63e0ad8f8"
+}

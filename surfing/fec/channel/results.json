@@ -1,0 +1,361 @@
+{
+  "seed": 8388978,
+  "single_lane": {
+    "pcs": {
+      "starts": 21760,
+      "safe_bits": 291,
+      "max_first_overload_bits": 601,
+      "overloaded_starts_by_bits": {
+        "291": 0,
+        "292": 1216,
+        "300": 10944
+      }
+    },
+    "paired": {
+      "starts": 21760,
+      "safe_bits": 563,
+      "max_first_overload_bits": 1201,
+      "overloaded_starts_by_bits": {
+        "526": 0,
+        "563": 0,
+        "564": 848,
+        "600": 16536,
+        "601": 16960
+      },
+      "pam4": {
+        "starts": 10880,
+        "safe_ui": 282,
+        "first_overload_starts": 848
+      }
+    },
+    "same_parity": {
+      "starts": 21760,
+      "safe_bits": 525,
+      "max_first_overload_bits": 1123,
+      "overloaded_starts_by_bits": {
+        "525": 0,
+        "526": 864,
+        "564": 17288,
+        "600": 17576,
+        "601": 17584
+      },
+      "pam4": {
+        "starts": 10880,
+        "safe_ui": 262,
+        "first_overload_starts": 864
+      }
+    }
+  },
+  "dispersed_overload_histogram": {
+    "32": [
+      508,
+      4,
+      0,
+      0,
+      0
+    ],
+    "48": [
+      280,
+      222,
+      10,
+      0,
+      0
+    ],
+    "56": [
+      58,
+      327,
+      125,
+      2,
+      0
+    ],
+    "60": [
+      4,
+      193,
+      288,
+      27,
+      0
+    ],
+    "64": [
+      0,
+      66,
+      319,
+      125,
+      2
+    ],
+    "80": [
+      0,
+      0,
+      19,
+      245,
+      248
+    ]
+  },
+  "decoder_cases": [
+    {
+      "name": "clean",
+      "bits": 0,
+      "symbols": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "failed": 0
+    },
+    {
+      "name": "first",
+      "bits": 1,
+      "symbols": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "failed": 0
+    },
+    {
+      "name": "last",
+      "bits": 1,
+      "symbols": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "failed": 0
+    },
+    {
+      "name": "pcs-limit",
+      "bits": 291,
+      "symbols": [
+        0,
+        0,
+        15,
+        15
+      ],
+      "failed": 0
+    },
+    {
+      "name": "pcs-over",
+      "bits": 292,
+      "symbols": [
+        0,
+        0,
+        15,
+        16
+      ],
+      "failed": 8
+    },
+    {
+      "name": "paired-limit",
+      "bits": 563,
+      "symbols": [
+        14,
+        15,
+        15,
+        15
+      ],
+      "failed": 0
+    },
+    {
+      "name": "paired-over",
+      "bits": 564,
+      "symbols": [
+        14,
+        16,
+        15,
+        15
+      ],
+      "failed": 2
+    },
+    {
+      "name": "same-limit",
+      "bits": 525,
+      "symbols": [
+        15,
+        14,
+        14,
+        14
+      ],
+      "failed": 0
+    },
+    {
+      "name": "same-over",
+      "bits": 526,
+      "symbols": [
+        16,
+        14,
+        14,
+        14
+      ],
+      "failed": 1
+    },
+    {
+      "name": "paired-526",
+      "bits": 526,
+      "symbols": [
+        15,
+        15,
+        14,
+        14
+      ],
+      "failed": 0
+    },
+    {
+      "name": "paired-aligned",
+      "bits": 600,
+      "symbols": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "failed": 0
+    },
+    {
+      "name": "paired-offset",
+      "bits": 600,
+      "symbols": [
+        15,
+        16,
+        15,
+        15
+      ],
+      "failed": 2
+    },
+    {
+      "name": "parity-boundary",
+      "bits": 121,
+      "symbols": [
+        4,
+        3,
+        4,
+        4
+      ],
+      "failed": 0
+    },
+    {
+      "name": "two-lanes",
+      "bits": 560,
+      "symbols": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "failed": 15
+    },
+    {
+      "name": "all-lanes",
+      "bits": 328,
+      "symbols": [
+        8,
+        16,
+        8,
+        8
+      ],
+      "failed": 2
+    },
+    {
+      "name": "one-bit-per-pair",
+      "bits": 300,
+      "symbols": [
+        8,
+        7,
+        8,
+        7
+      ],
+      "failed": 0
+    },
+    {
+      "name": "short-drop",
+      "bits": 249,
+      "symbols": [
+        13,
+        13,
+        13,
+        13
+      ],
+      "failed": 0
+    },
+    {
+      "name": "full-drop",
+      "bits": 1379,
+      "symbols": [
+        68,
+        67,
+        68,
+        68
+      ],
+      "failed": 15
+    },
+    {
+      "name": "cross-tail",
+      "bits": 400,
+      "symbols": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "failed": 0
+    },
+    {
+      "name": "cross-head",
+      "bits": 400,
+      "symbols": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "failed": 0
+    },
+    {
+      "name": "clustered-60",
+      "bits": 60,
+      "symbols": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "failed": 0
+    },
+    {
+      "name": "dispersed-32",
+      "bits": 32,
+      "symbols": [
+        4,
+        12,
+        8,
+        8
+      ],
+      "failed": 0
+    },
+    {
+      "name": "dispersed-60",
+      "bits": 60,
+      "symbols": [
+        16,
+        15,
+        18,
+        11
+      ],
+      "failed": 5
+    },
+    {
+      "name": "dispersed-80",
+      "bits": 80,
+      "symbols": [
+        19,
+        20,
+        26,
+        12
+      ],
+      "failed": 7
+    }
+  ],
+  "stimulus_sha256": "d7aed6967bf0c105ad4c71097f02f80bae42f0c9323a6ea517f47c6580874427",
+  "expected_trace_sha256": "28a66361cd6ac42e12d8eac86474b2bd818801290fe471061fc483b56b2bc857"
+}

@@ -1,0 +1,14 @@
+read_verilog -sv -formal build/fec/rx_key4/fec_rx_key4.sv
+design -save source
+
+prep -top fec_rx_key4_queue -flatten
+chformal -lower
+opt
+sat -seq 2 -tempinduct -maxsteps 5 -set-assumes -prove-asserts -verify
+
+design -load source
+chparam -set SLOTS 8 fec_rx_key4_queue
+prep -top fec_rx_key4_queue -flatten
+chformal -lower
+opt
+sat -seq 2 -tempinduct -maxsteps 5 -set-assumes -prove-asserts -verify

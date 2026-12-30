@@ -1,0 +1,5 @@
+read_verilog -sv -formal surfing/fec/rx/fec_rx.sv
+prep -top fec_rx_queue -flatten
+chformal -lower
+opt
+sat -seq 2 -tempinduct -maxsteps 6 -set-assumes -prove-asserts -verify -show-inputs -show-outputs

@@ -1,0 +1,19 @@
+[tasks]
+one
+two
+
+[options]
+mode prove
+
+[engines]
+abc pdr
+
+[script]
+read -formal -sv fec_encode_stream.sv history_check.sv
+one: chparam -set LATENCY 1 history_check
+two: chparam -set LATENCY 2 history_check
+prep -top history_check
+
+[files]
+surfing/fec/encoder/fec_encode_stream.sv
+surfing/fec/encoder/history_check.sv

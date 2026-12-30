@@ -1,0 +1,18 @@
+read_verilog -sv -formal surfing/fec/rx/fec_mask_dispatch.sv
+design -save source
+
+# Verify the control with arbitrary keys. The data array has no path
+# to the queue state and is pruned with the unused coefficient port.
+delete -output fec_mask_dispatch/w:coefficients
+prep -top fec_mask_dispatch -flatten
+chformal -lower
+opt
+sat -seq 2 -tempinduct -maxsteps 5 -set-assumes -prove-asserts -verify
+
+design -load source
+chparam -set SLOTS 8 fec_mask_dispatch
+delete -output fec_mask_dispatch/w:coefficients
+prep -top fec_mask_dispatch -flatten
+chformal -lower
+opt
+sat -seq 2 -tempinduct -maxsteps 5 -set-assumes -prove-asserts -verify

@@ -1,0 +1,13 @@
+read_verilog -sv -noautowire surfing/fec/key/fec_key.sv
+proc
+opt_clean
+expose fec_key/w:busy fec_key/w:update fec_key/w:round_idx fec_key/w:delta fec_key/w:scale
+expose -input fec_key/w:discrepancy
+read_verilog -sv -formal -noautowire surfing/fec/key/schedule.sv
+hierarchy -check -top key_schedule
+prep -top key_schedule -flatten
+async2sync
+chformal -lower
+opt -full
+check -assert
+sat -seq 2 -tempinduct -maxsteps 5 -set-assumes -prove-asserts -verify -show-inputs -show-regs

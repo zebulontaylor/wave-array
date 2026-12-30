@@ -1,0 +1,748 @@
+{
+  "compiler": "Y-2026.03_Full64",
+  "runs": {
+    "wave-fec full": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/bench/fec.hex": "199962a76ae030d00ddff44d78e5347e29b4459f5c5940c6d010dd5f175172cb",
+        "build/fec/bench/kernels.hex": "bcca593a1d1244cc06310d59e40235c9584f5df8a415d2e53f882209b1ab7a2d",
+        "build/fec/bench/plan.json": "bd98e0bef56bb711d46bfff57a16363b030f92785c2b468d10140374b936d93d",
+        "build/fec/syndrome/fec4.sv": "5788da2e5757d3e4fc06dcd13e3f576e4b6fa4a476a7f3977e7903508890de22",
+        "build/fec/syndrome/fec8.sv": "4e563caa37cc1375a3150dc3a6f2b468131dba5f29c51138b621686d19b261e6",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/bench/fec_tb.sv": "f9be262a17b31d131ce2448bf5c335bb986a45cd3772eba15bbce38332db6703",
+        "surfing/fec/bench/run.py": "4df90bcd824a24ed8585b83fdcc3b74858077c53c368a497c700f8c60df6eda1",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "fec.log": "4b0a65d83f2c462ce3a1b6bbefbf0680584cc8b2d867e35931747630a8d66ced"
+      },
+      "markers": [
+        "PASS fec_tb cycles=12438 frames=25"
+      ],
+      "run": "run.7VpT86YK",
+      "top": "fec_tb"
+    },
+    "wave-fec smoke": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/bench/fec.hex": "82a4169f8a3879b78410807ec7e413271e8b00ba785b479d7b9a4c52b8c34bb4",
+        "build/fec/bench/kernels.hex": "9afb61403a53c4f2519259f04858a7f6d79fd78e7736369c4bca49685ea69666",
+        "build/fec/bench/plan.json": "90459521a0f6b1a4894a97984218d913ac073c2dbd5eb9eaeab59987dcb63ea5",
+        "build/fec/syndrome/fec4.sv": "5788da2e5757d3e4fc06dcd13e3f576e4b6fa4a476a7f3977e7903508890de22",
+        "build/fec/syndrome/fec8.sv": "4e563caa37cc1375a3150dc3a6f2b468131dba5f29c51138b621686d19b261e6",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/bench/fec_tb.sv": "f9be262a17b31d131ce2448bf5c335bb986a45cd3772eba15bbce38332db6703",
+        "surfing/fec/bench/run.py": "4df90bcd824a24ed8585b83fdcc3b74858077c53c368a497c700f8c60df6eda1",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "fec.log": "bf6e16f2b654fbf90eb68fb41391f37afd44b705deb4b3ec8300acaed105d4f1"
+      },
+      "markers": [
+        "PASS fec_tb cycles=1091 frames=9"
+      ],
+      "run": "run.YSIE3f9n",
+      "top": "fec_tb"
+    },
+    "wave-fec-bank": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/bench/bank.hex": "ac780956a17f328aea14d7db99312c33c69f02f99d415094c3f72e371fc62aff",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/bench/bank.py": "927dd8caa62dd8791ee4a843d05002fdb0667d19deb6fd9226c7d9331fecdb7c",
+        "surfing/fec/bench/fec_bank_tb.sv": "a3b1b2a35ca5b8fd8f6c2973429dcc8ae16e780aab08a6181a4cf2b89cc629c3",
+        "surfing/fec/bench/run.py": "4df90bcd824a24ed8585b83fdcc3b74858077c53c368a497c700f8c60df6eda1",
+        "surfing/fec/gearbox/fec_bank.sv": "4d53148a47d60a580a71153ea1d1c9797a1324d47bfc43c656b9fb2c99fa6ccb",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/reference/vectors.py": "4d7d800ce60ef9a8c892ab8e1af53b7e76bb4ac58ba2f6392c79912070fbf9f8",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "bank.log": "3fa85892e0cd85d88a076298bedf232112898a43e0d003610b6f8843b75af7c2"
+      },
+      "markers": [
+        "PASS fec_bank_tb frames=128"
+      ],
+      "run": "run.7BLmQ52q",
+      "top": "fec_bank_tb"
+    },
+    "wave-fec-channel": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/link/link.hex": "d7aed6967bf0c105ad4c71097f02f80bae42f0c9323a6ea517f47c6580874427",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/channel/cases.py": "959dd7189af04c1fa1e8bcee30afea03527466f088eb243be3d86438412497d3",
+        "surfing/fec/channel/lanes.py": "8f277896be6a3d32cf37959573ed3503bee7e39b14a0baba28087bc6be596cc9",
+        "surfing/fec/channel/run.py": "a5974931cc34c765caa028f6c9ca72f43dd1421e3fac3aa8cc392b5e0d309cb7",
+        "surfing/fec/decoder/__init__.py": "c9e6605aca1c9a6075c9ff8ffdbb091523970f6e27f0e1b466e28e70cb8d4b41",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/gearbox/fec_bank.sv": "4d53148a47d60a580a71153ea1d1c9797a1324d47bfc43c656b9fb2c99fa6ccb",
+        "surfing/fec/gearbox/fec_link.sv": "fd6a0ef693707b08b0de01bdf02b4f0490dcb16d7fc7097a9b4a87a9065109a9",
+        "surfing/fec/gearbox/fec_link_tb.sv": "ee5c16152acb504d027a27dbef62d1a2a7ef10fa0d177d703708256279978f6e",
+        "surfing/fec/gearbox/vectors.py": "ec40cf333f966b50a17e7e953728b120656684923c29a82979ff189a9e67f233",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "link.log": "28a66361cd6ac42e12d8eac86474b2bd818801290fe471061fc483b56b2bc857"
+      },
+      "markers": [
+        "PASS fec_link_tb frames=24"
+      ],
+      "run": "run.2pfsYEan",
+      "top": "fec_link_tb"
+    },
+    "wave-fec-eval": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/eval/eval.hex": "16ca3fc99d74e794d22a9b5801935441f012899c3e24fb71473378e6aa68d485",
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "surfing/fec/eval/fec_eval_tb.sv": "25d7d733fe9e57e573cb09790084d04681ad5a23b189aa7cf2b495d51815b609",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/eval/run.py": "e8d18a52f89d110a5340deb6cfbb865816d20bbdf5b5af03b52ebb528f49c18a",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "eval.log": "27987e218e1e50352f26948240dfe644f7bff58107f877ddcb9136c7733ce142"
+      },
+      "markers": [
+        "PASS fec_eval_tb frames=168"
+      ],
+      "run": "run.SiPIaxXL",
+      "top": "fec_eval_tb"
+    },
+    "wave-fec-fold": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/fold/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/fold/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "build/fec/fold/fec_stripe2.sv": "f94333a27680e12026843bc48bb9abc17f19ba4a5ed3f0f98e27d918db1d528b",
+        "build/fec/fold/fec_stripe4.sv": "a67b2286db7213eaa699acefc2af3ef6b385239fe5a395dd2ebbb73cdf672003",
+        "build/fec/fold/fold.hex": "f286893d0ccad125c17c24ab525b9d2ea6d3ac5f81ac23d981f18a6f65a2bfa6",
+        "surfing/fec/fold/fec_fold_tb.sv": "876bf884d94be7b9788a8314b4ba5768cd2bf3f1a522aa36c04f940356798f1c",
+        "surfing/fec/fold/generate.py": "4f323615c3c84c75a9ae8a50197001a8e3efaec503f4e834f5432b2dac0e6117",
+        "surfing/fec/fold/run.py": "4d9b6c2739e482da78a5b8bed3db2be275130bbaf67c00c14410767e1a9a6aa6",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "fold.log": "9d8c2ec1bd03a7c0ef09c9e5b2cb6f7ab4df790515435fe8974d11f28aeb9dea"
+      },
+      "markers": [
+        "PASS fec_fold_tb frames=49"
+      ],
+      "run": "run.wYkhh8rG",
+      "top": "fec_fold_tb"
+    },
+    "wave-fec-key": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/key/key.hex": "a2612e7c2f9b13413d26b6dbedb6f76d5eef0a8834da1aec6a9aee0ef417c21e",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/key/fec_key_tb.sv": "e2f443faab3e8a0103c3e65ea9582ca0de15e7a61c86ffd300a7fede7bc57819",
+        "surfing/fec/key/run.py": "206aa66e95e69b6fa33d5e3bea81218da154cb7dfcbdd92905b6d5c0731a482d",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36"
+      },
+      "logs": {
+        "key.log": "5e0b903b8a2fa6dfea3e21d5b96ced42c3e9c7ab471665485d38a989f9e0568a"
+      },
+      "markers": [
+        "PASS fec_key_tb frames=220"
+      ],
+      "run": "run.YWwARdQu",
+      "top": "fec_key_tb"
+    },
+    "wave-fec-key4": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/key4/key4.hex": "b59c738601eb2db8c8e9bd3a259b3b68a8c902f33b2f4a9ad4beeb1d7d1d5a47",
+        "surfing/fec/key/interleaved/fec_key4.sv": "41b3686897434bc593eeb88b39b65d6282db386ea22888c2c70b5374545cebd1",
+        "surfing/fec/key/interleaved/fec_key4_tb.sv": "f13d8fc913fd5d352738eceb463df0ad8779c5bcd505fa170e1640c648ad7521",
+        "surfing/fec/key/interleaved/run.py": "b215b7fdcef88a758aaae97055fdd99d12864b76ca658da05f9247b2435558e7",
+        "surfing/fec/key/run.py": "206aa66e95e69b6fa33d5e3bea81218da154cb7dfcbdd92905b6d5c0731a482d",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36"
+      },
+      "logs": {
+        "key4.log": "f20fd80fd67406760cfc157ce3d71775a3a7578c478228dadb6697af567593b8"
+      },
+      "markers": [
+        "PASS fec_key4_tb frames=221"
+      ],
+      "run": "run.ZJfZiyGm",
+      "top": "fec_key4_tb"
+    },
+    "wave-fec-link": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/link/link.hex": "8c9cdaabcdc7840749f9f838411100e85a3a6587b79ff079bbfd012bfd86aba1",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/gearbox/fec_bank.sv": "4d53148a47d60a580a71153ea1d1c9797a1324d47bfc43c656b9fb2c99fa6ccb",
+        "surfing/fec/gearbox/fec_link.sv": "fd6a0ef693707b08b0de01bdf02b4f0490dcb16d7fc7097a9b4a87a9065109a9",
+        "surfing/fec/gearbox/fec_link_tb.sv": "ee5c16152acb504d027a27dbef62d1a2a7ef10fa0d177d703708256279978f6e",
+        "surfing/fec/gearbox/vectors.py": "ec40cf333f966b50a17e7e953728b120656684923c29a82979ff189a9e67f233",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "link.log": "f92156b40f48b9efd30f416320c85f54fa4572e9de1e2d9d998584b160372b5e"
+      },
+      "markers": [
+        "PASS fec_link_tb frames=38"
+      ],
+      "run": "run.wVYIWfGE",
+      "top": "fec_link_tb"
+    },
+    "wave-fec-link-projected": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/link_projected/fec_link_projected.sv": "206dfa1cd49dc3c17cee1baa76f55de4dbd82db5489d9edaaa45d09d87bb4692",
+        "build/fec/link_projected/link.hex": "7562089a7536bbbb35734af0549ca04c14ff70ffdd0557db2ed426bfff5703ae",
+        "build/fec/pulses/projected.json": "1043bc5939e1019303788efba8716df999ebcc9d0554a219f62bbcc9491c8a37",
+        "build/fec/pulses/projected.sv": "b85e7363bad3612303379819928e9391a2b0f15de4fa9279fdedd7a1387ffe8c",
+        "build/fec/pulses/projected_tx.json": "88cc162694382a90bba9a1b13e4dd51b61e72ed887a3661a5489b6d6afcab637",
+        "build/fec/pulses/projected_tx.sv": "52014cfcc9ec43a1d15a2305ef8e44b4fdbbd8ca37ec227ab3a491305262a740",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/decoder/__init__.py": "c9e6605aca1c9a6075c9ff8ffdbb091523970f6e27f0e1b466e28e70cb8d4b41",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/gearbox/fec_bank.sv": "4d53148a47d60a580a71153ea1d1c9797a1324d47bfc43c656b9fb2c99fa6ccb",
+        "surfing/fec/gearbox/fec_link.sv": "fd6a0ef693707b08b0de01bdf02b4f0490dcb16d7fc7097a9b4a87a9065109a9",
+        "surfing/fec/gearbox/fec_projected_tb.sv": "d05fd637dcd9e02584eddbdf61807d6d7c76ee5511b57d3464c5defc231e2363",
+        "surfing/fec/gearbox/projected.py": "39be9a960dd803ec99b1f96e24279f3e367c5006357af3451a83e226f4766465",
+        "surfing/fec/gearbox/vectors.py": "ec40cf333f966b50a17e7e953728b120656684923c29a82979ff189a9e67f233",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/projected.py": "4edf03c8b54ffbcd2a8cac2e41f05090f85f48a15f40b0a1e26531a5ee8247ac",
+        "surfing/fec/pulses/projected_tx.py": "909f4e10798535dd5f7f37859108b1b4ca6c4754d6cf80ac66799413c3a89c42",
+        "surfing/fec/pulses/register.py": "8a4ccfa963642ed70cfac5d935ab5ab46539ee10f8a8ea13cfbeedfaf0d72f08",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/roundtrip.py": "c9f4320603c16ba1053c5441932e33224b092c0601ae43cd0540c4811417fedb",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "link.log": "e7e9afa91df7311295713e2c1e799e0e4a7f13272d92b3c48dff18ed1cf6129b"
+      },
+      "markers": [
+        "PASS fec_projected_tb frames=12"
+      ],
+      "run": "run.yGdqTIhW",
+      "top": "fec_projected_tb"
+    },
+    "wave-fec-products": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/products/fec_mul2.sv": "ac380e849a2e455743ce2aa26cefae522e835af4bb1937cd68b8d3c33d6a4d6c",
+        "build/fec/products/fec_pow15.sv": "50088111571cc4a5968057cffabb06797a1b948ee514ea1117639cd22afd0961",
+        "build/fec/products/fec_pow17.sv": "de64c623aa6c539a8713d6c35d2786e262c59f0b144042f75d2da247de22389f",
+        "build/fec/products/fec_pow3.sv": "d57f49a10b43f1cd1dc5035f2299a0d9a48f34b6bd9ee6431eceb4ca00e7d859",
+        "build/fec/products/fec_pow5.sv": "0d3d458bc895fc33316bbe96bf69672cf6594b7c82e1fc116e58212159a8a8f0",
+        "build/fec/products/products.hex": "9d2aaffcf80f4d4e7b08488a5171f2cbc8a4238e27002334c6c68256e6a4b016",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/eval/products/fec_products_tb.sv": "1c5c0d90c096b1895a807f9432efd8cec40c70b4a07dab42a77bef405ab3da98",
+        "surfing/fec/eval/products/generate.py": "330ab551e8c3deba7a5c47ecba62200e518245d847b6606aba19377958ac07ca",
+        "surfing/fec/eval/products/run.py": "7e8cf734694cbf8befcb00eee9e77a8683d05eede3320b9e489cfa8774fc83a2",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "products.log": "70e847921de3e27abb31910fc33c9592bafe8e17e903832eb2aebdb7bf95e8c6"
+      },
+      "markers": [
+        "PASS fec_products_tb cycles=136"
+      ],
+      "run": "run.EbJ7hDDO",
+      "top": "fec_products_tb"
+    },
+    "wave-fec-products-rx": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/products_path/fec_eval.sv": "ad73f5fd36cc7d26fd0ad3a3a26ace73ae6bc76cd25b14fe9644ff29410de46d",
+        "build/fec/products_path/fec_pow3.sv": "b7010de054698c706805fdbbb64e71aa794722b5cbca04dabdb062317ea438ea",
+        "build/fec/products_path/products.hex": "7d72f46decc6a274ea106477ec85af18e4d27a915b9d62272fff51df696c7fc5",
+        "build/fec/products_path/profile.json": "01d9ef7c5e4cbb2cf0df9b93a992b2acda049e90616f2ce09461e55a18531512",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/eval/products/active.py": "681a5a13a3f417b96d5dd115e121eba456af26717ec9f24640d572a73899ed27",
+        "surfing/fec/eval/products/fec_products_rx_tb.sv": "54d3265dfcbb515da3fe4975789ad435c83c999005dc895c380e84d4c95809f5",
+        "surfing/fec/eval/products/generate.py": "330ab551e8c3deba7a5c47ecba62200e518245d847b6606aba19377958ac07ca",
+        "surfing/fec/eval/products/run.py": "7e8cf734694cbf8befcb00eee9e77a8683d05eede3320b9e489cfa8774fc83a2",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/pulses/product.py": "192bcbf5ab96449e9efc68c0921a4edbb24040c18a70cda7e0da057888d2bc05",
+        "surfing/fec/pulses/trained.py": "f28b4e72fe31aaeefedf27d3536c22468c03ee0665a545ccda5f4d0431153156",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "products_rx.log": "eb177a8f00be7780510dc6fa3a792b5789a62cbba23ca7045872a5eaf058fefa"
+      },
+      "markers": [
+        "PASS fec_products_rx_tb cycles=431"
+      ],
+      "run": "run.2EwLi9b9",
+      "top": "fec_products_rx_tb"
+    },
+    "wave-fec-pulses clip": {
+      "exit_code": 3,
+      "inputs": {
+        "build/fec/bench/kernels.hex": "9afb61403a53c4f2519259f04858a7f6d79fd78e7736369c4bca49685ea69666",
+        "build/fec/bench/plan.json": "90459521a0f6b1a4894a97984218d913ac073c2dbd5eb9eaeab59987dcb63ea5",
+        "build/fec/pulses/cones.sv": "10964787618a63e861e15eacf228d9ada607cfbaca6c9df1f97fd35f18655bb0",
+        "build/fec/pulses/hashes.json": "23130c86b95186d0810b2d9dcd3d1727949b851f65e7cca296fd53c29a7c1f54",
+        "surfing/fec/bench/fec_pulses_tb.sv": "1778fa732f2be2ca06cae96c522d43437422868efd280a6e05a2d2df81d53d4b",
+        "surfing/fec/bench/pulse.py": "77f6bca27e2cd478680bc758f68428382cee61839ccfbd1832195dfa86a561b4",
+        "surfing/fec/bench/run.py": "4df90bcd824a24ed8585b83fdcc3b74858077c53c368a497c700f8c60df6eda1",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/emit.py": "e40e9002aa88f36e0701ea0f7ee3f3293edd0224e3d0a5c5342fab73b1638b5d",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {},
+      "markers": [
+        "incorrect launch width"
+      ],
+      "run": "run.h1IfpbWy",
+      "top": "fec_pulses_tb"
+    },
+    "wave-fec-pulses full": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/bench/kernels.hex": "bcca593a1d1244cc06310d59e40235c9584f5df8a415d2e53f882209b1ab7a2d",
+        "build/fec/bench/plan.json": "bd98e0bef56bb711d46bfff57a16363b030f92785c2b468d10140374b936d93d",
+        "build/fec/pulses/cones.sv": "10964787618a63e861e15eacf228d9ada607cfbaca6c9df1f97fd35f18655bb0",
+        "build/fec/pulses/hashes.json": "23130c86b95186d0810b2d9dcd3d1727949b851f65e7cca296fd53c29a7c1f54",
+        "surfing/fec/bench/fec_pulses_tb.sv": "1778fa732f2be2ca06cae96c522d43437422868efd280a6e05a2d2df81d53d4b",
+        "surfing/fec/bench/pulse.py": "77f6bca27e2cd478680bc758f68428382cee61839ccfbd1832195dfa86a561b4",
+        "surfing/fec/bench/run.py": "4df90bcd824a24ed8585b83fdcc3b74858077c53c368a497c700f8c60df6eda1",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/emit.py": "e40e9002aa88f36e0701ea0f7ee3f3293edd0224e3d0a5c5342fab73b1638b5d",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {},
+      "markers": [
+        "FEC_OVERLAP period_ps=420 levels=0,4,8 words=3",
+        "FEC_RAILS period_ps=420 levels=4,5,9 cycles=12438",
+        "FEC_RAILS period_ps=720 levels=4,5,9 cycles=12438",
+        "PASS fec_pulses_tb cycles=12438"
+      ],
+      "run": "run.jjwkxUhR",
+      "top": "fec_pulses_tb"
+    },
+    "wave-fec-roundtrip": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "build/fec/encoder/fec_tx_tail_pulses.sv": "507013f072a6f5da425a032734419a512fe90afb2279dcd67c25a39070839e95",
+        "build/fec/encoder/pulses.json": "eca9dac850a24b95e5d4faad47307aec0b481a8e671f054e0f1320ebf9aba7b3",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/pulses/register.json": "ebead97e7cb1f6d3a5441c09a69d6a7e56aaf71dc29a7a2e304a621009cfaf4d",
+        "build/fec/pulses/register.sv": "abed7d3c2469fdb1715c28d1719e34e996ad7b9668e152b8b91d414f8331cc0a",
+        "build/fec/rx/roundtrip.hex": "70c6fc7fe1a1ad39d899d4e7fcd9516f24bd7b68165d96d5e701bb1149520a04",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/decoder/__init__.py": "c9e6605aca1c9a6075c9ff8ffdbb091523970f6e27f0e1b466e28e70cb8d4b41",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/register.py": "8a4ccfa963642ed70cfac5d935ab5ab46539ee10f8a8ea13cfbeedfaf0d72f08",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_roundtrip_tb.sv": "ee730c496759f81b0aa299acd3b79d7fba1f38616a3422e54f8ab2bc8319efad",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/roundtrip.py": "c9f4320603c16ba1053c5441932e33224b092c0601ae43cd0540c4811417fedb",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "roundtrip.log": "2ecfaa931c95d853efbe85d048d27aef59fed95cbfd413a820fb6ddda177d958"
+      },
+      "markers": [
+        "PASS fec_roundtrip_tb frames=8"
+      ],
+      "run": "run.yZgr6VUQ",
+      "top": "fec_roundtrip_tb"
+    },
+    "wave-fec-roundtrip-projected": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/pulses/projected.json": "1043bc5939e1019303788efba8716df999ebcc9d0554a219f62bbcc9491c8a37",
+        "build/fec/pulses/projected.sv": "b85e7363bad3612303379819928e9391a2b0f15de4fa9279fdedd7a1387ffe8c",
+        "build/fec/pulses/projected_tx.json": "88cc162694382a90bba9a1b13e4dd51b61e72ed887a3661a5489b6d6afcab637",
+        "build/fec/pulses/projected_tx.sv": "52014cfcc9ec43a1d15a2305ef8e44b4fdbbd8ca37ec227ab3a491305262a740",
+        "build/fec/rx/roundtrip.hex": "70c6fc7fe1a1ad39d899d4e7fcd9516f24bd7b68165d96d5e701bb1149520a04",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/decoder/__init__.py": "c9e6605aca1c9a6075c9ff8ffdbb091523970f6e27f0e1b466e28e70cb8d4b41",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/projected.py": "4edf03c8b54ffbcd2a8cac2e41f05090f85f48a15f40b0a1e26531a5ee8247ac",
+        "surfing/fec/pulses/projected_tx.py": "909f4e10798535dd5f7f37859108b1b4ca6c4754d6cf80ac66799413c3a89c42",
+        "surfing/fec/pulses/register.py": "8a4ccfa963642ed70cfac5d935ab5ab46539ee10f8a8ea13cfbeedfaf0d72f08",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_roundtrip_tb.sv": "ee730c496759f81b0aa299acd3b79d7fba1f38616a3422e54f8ab2bc8319efad",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/roundtrip.py": "c9f4320603c16ba1053c5441932e33224b092c0601ae43cd0540c4811417fedb",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "roundtrip.log": "2ecfaa931c95d853efbe85d048d27aef59fed95cbfd413a820fb6ddda177d958"
+      },
+      "markers": [
+        "PASS fec_roundtrip_tb frames=8"
+      ],
+      "run": "run.xR6sq3wm",
+      "top": "fec_roundtrip_tb"
+    },
+    "wave-fec-rx": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/rx/config.sv": "66ba43e9719dbcb5bad2ea2e880095892f7454891e8117fc09c64be0a1446220",
+        "build/fec/rx/rx.hex": "d57af11843fa6b5eca095da5fb32dbd20ad7536acbc5e0fa15b5f162408e81b1",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/fec_rx_tb.sv": "21d9d97a613a6655414133dbe04c7f706f3d8871311b98248d7e2eda8f302601",
+        "surfing/fec/rx/run.py": "a72f8586e90984508834590a506d9ea7a7d329ba987d8a85f7d36ee89e27ac66",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "rx.log": "2e514b8704818ff99eb813c3cfa85cf817df90ef463501b0a90319318a479b10"
+      },
+      "markers": [
+        "PASS fec_rx_tb frames=84"
+      ],
+      "run": "run.I04HNfTH",
+      "top": "fec_rx_tb"
+    },
+    "wave-fec-rx-key4": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/eval/fec_eval_local.sv": "77cde4bbd18e444cd445c40e9a753666da28c2ba744d910e987feb8c602c0176",
+        "build/fec/rx_key4/fec_rx_key4.sv": "9b845ef4d2e1b46058a9e3e62ebb570ac087e34db1702b23fda860621b32ad47",
+        "build/fec/rx_key4/key4_rx.hex": "f8b99b34340748ad9847750c7ae9af1d8d41e71f9e88652ef836bbb65ac7d639",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/key/interleaved/fec_key4.sv": "41b3686897434bc593eeb88b39b65d6282db386ea22888c2c70b5374545cebd1",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_mask_dispatch.sv": "a389f790f50d7bf8abcd7372af2756f1bb2c0941634f02d3fa1ddb05b15008e9",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/fec_rx_key4_tb.sv": "9d117fe3d232279de8209395a993f5fdd4362e516c9adbeb5ef779e39917f71f",
+        "surfing/fec/rx/key4.py": "dd095449320172747d1ccc448cbf047f13bda6cd7e42dbc45c0e13700bb4f9d9",
+        "surfing/fec/rx/run.py": "a72f8586e90984508834590a506d9ea7a7d329ba987d8a85f7d36ee89e27ac66",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "key4_rx.log": "65759a4a497bf58ff913d9fe001a121bafbdf3e431e931f60bd1a8ab7847ed8f"
+      },
+      "markers": [
+        "PASS fec_rx_key4_tb frames=53"
+      ],
+      "run": "run.yPfZN2gG",
+      "top": "fec_rx_key4_tb"
+    },
+    "wave-fec-rx-projected": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/pulses/projected.json": "1043bc5939e1019303788efba8716df999ebcc9d0554a219f62bbcc9491c8a37",
+        "build/fec/pulses/projected.sv": "b85e7363bad3612303379819928e9391a2b0f15de4fa9279fdedd7a1387ffe8c",
+        "build/fec/rx/config.sv": "507da4db769411194cb58d657c7129916681d4d9c48ab7cf8f395199132abc14",
+        "build/fec/rx/projected_tb.sv": "bb9da1a9056fdc36a097ab3a34a0e4c79faabb776e3eb0af27e4637cc2e24f46",
+        "build/fec/rx/rx.hex": "2f501ddb8afe6980f13922d8c440b2af854e23fdde433f70d654146f9bbd6ade",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/projected.py": "4edf03c8b54ffbcd2a8cac2e41f05090f85f48a15f40b0a1e26531a5ee8247ac",
+        "surfing/fec/pulses/register.py": "8a4ccfa963642ed70cfac5d935ab5ab46539ee10f8a8ea13cfbeedfaf0d72f08",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/fec_rx_tb.sv": "21d9d97a613a6655414133dbe04c7f706f3d8871311b98248d7e2eda8f302601",
+        "surfing/fec/rx/projected.py": "e97b93d4ea5ed4132a97a536e0e40b75129b36a0f712637dee30b80f3724dd32",
+        "surfing/fec/rx/run.py": "a72f8586e90984508834590a506d9ea7a7d329ba987d8a85f7d36ee89e27ac66",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "rx.log": "f5f65786ebd9b7fd64287864360bb98a9ee350db050eed3f28b21527ce0eeb4d"
+      },
+      "markers": [
+        "PASS fec_rx_tb frames=10"
+      ],
+      "run": "run.BQ5v6755",
+      "top": "fec_rx_tb"
+    },
+    "wave-fec-rx-pulses": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/pulses/register.json": "ebead97e7cb1f6d3a5441c09a69d6a7e56aaf71dc29a7a2e304a621009cfaf4d",
+        "build/fec/pulses/register.sv": "abed7d3c2469fdb1715c28d1719e34e996ad7b9668e152b8b91d414f8331cc0a",
+        "build/fec/rx/config.sv": "507da4db769411194cb58d657c7129916681d4d9c48ab7cf8f395199132abc14",
+        "build/fec/rx/rx.hex": "c1a79a8b9497cdc7b946fd2b1a004e3ebd11a699339787187b7692d3925f9efa",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/register.py": "8a4ccfa963642ed70cfac5d935ab5ab46539ee10f8a8ea13cfbeedfaf0d72f08",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/fec_rx_tb.sv": "21d9d97a613a6655414133dbe04c7f706f3d8871311b98248d7e2eda8f302601",
+        "surfing/fec/rx/run.py": "a72f8586e90984508834590a506d9ea7a7d329ba987d8a85f7d36ee89e27ac66",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "rx.log": "82233625688313845710d464d244f3bbc701b6fbf3d2bd0fa8765ee85145701e"
+      },
+      "markers": [
+        "PASS fec_rx_tb frames=47"
+      ],
+      "run": "run.ktLPAtjt",
+      "top": "fec_rx_tb"
+    },
+    "wave-fec-sparse": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/sparse/design.sv": "95b64ae331bfe63c80c452abe784ddb5bfb297a200e6056f18298a26ec256b4d",
+        "build/fec/sparse/sparse.hex": "4d8564210fd161cbebf185ea60aa521902eac1d5e4303da073c4028b80ab991e",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/eval/run.py": "e8d18a52f89d110a5340deb6cfbb865816d20bbdf5b5af03b52ebb528f49c18a",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/run.py": "a72f8586e90984508834590a506d9ea7a7d329ba987d8a85f7d36ee89e27ac66",
+        "surfing/fec/sparse/fec_sparse.sv": "f1684840114906f5061fafd924f092f62880fafb42d28d2922376bba63e0fe27",
+        "surfing/fec/sparse/fec_sparse_tb.sv": "73617d6a474339fe7b53ca7a373c9ad484ee4f87a11531701858a7a29147b3f5",
+        "surfing/fec/sparse/run.py": "1bfb93e21e58c91084ea301f7b9ae74071fc4a98b051d39440bf6c7d34343a52",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "sparse.log": "ee57b1b5a8fc2cacc8dcac076a78b60347f7246163ba9dfb291556cc365233c5"
+      },
+      "markers": [
+        "PASS fec_sparse_tb frames=97"
+      ],
+      "run": "run.H8uFbrRB",
+      "top": "fec_sparse_tb"
+    },
+    "wave-fec-sparse-pulses": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/sparse/design.sv": "591853d86181749cb86cdd3c2b4aff6218ca4596efc4184c4658ce603046677c",
+        "build/fec/sparse/sparse.hex": "7fee9553cd3ac18a4c594f4a030b710f8625a728d914a6b6fdd65d082b0a1c25",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/eval/products/active.py": "681a5a13a3f417b96d5dd115e121eba456af26717ec9f24640d572a73899ed27",
+        "surfing/fec/eval/products/generate.py": "330ab551e8c3deba7a5c47ecba62200e518245d847b6606aba19377958ac07ca",
+        "surfing/fec/eval/run.py": "e8d18a52f89d110a5340deb6cfbb865816d20bbdf5b5af03b52ebb528f49c18a",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/pulses/product.py": "192bcbf5ab96449e9efc68c0921a4edbb24040c18a70cda7e0da057888d2bc05",
+        "surfing/fec/pulses/trained.py": "f28b4e72fe31aaeefedf27d3536c22468c03ee0665a545ccda5f4d0431153156",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/rx/run.py": "a72f8586e90984508834590a506d9ea7a7d329ba987d8a85f7d36ee89e27ac66",
+        "surfing/fec/sparse/fec_sparse.sv": "f1684840114906f5061fafd924f092f62880fafb42d28d2922376bba63e0fe27",
+        "surfing/fec/sparse/fec_sparse_tb.sv": "73617d6a474339fe7b53ca7a373c9ad484ee4f87a11531701858a7a29147b3f5",
+        "surfing/fec/sparse/run.py": "1bfb93e21e58c91084ea301f7b9ae74071fc4a98b051d39440bf6c7d34343a52",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "sparse.log": "8102cbb57710aa48e64a063d52bfaff040d70177c9d6eca774bb7ad8b8708090"
+      },
+      "markers": [
+        "PASS fec_sparse_tb frames=97"
+      ],
+      "run": "run.Zs1Z4Da2",
+      "top": "fec_sparse_tb"
+    },
+    "wave-fec-striped": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+        "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+        "build/fec/link/link.hex": "8c9cdaabcdc7840749f9f838411100e85a3a6587b79ff079bbfd012bfd86aba1",
+        "build/fec/striped/fec_stripe_maps.sv": "649ecbf6fb68204cee01b53fd20d598b12b4a43b2b2a37088db0637a19af5897",
+        "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+        "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/eval/generate.py": "f5958d50b8cbe4fdaf81146de53c98a49de46530eeb373b9666e8557b8e88d93",
+        "surfing/fec/gearbox/fec_bank.sv": "4d53148a47d60a580a71153ea1d1c9797a1324d47bfc43c656b9fb2c99fa6ccb",
+        "surfing/fec/gearbox/fec_link.sv": "fd6a0ef693707b08b0de01bdf02b4f0490dcb16d7fc7097a9b4a87a9065109a9",
+        "surfing/fec/gearbox/fec_link_tb.sv": "ee5c16152acb504d027a27dbef62d1a2a7ef10fa0d177d703708256279978f6e",
+        "surfing/fec/gearbox/fec_striped.sv": "8e02c152f8344c0e8ad537c39fd772c9262a7d388a502f58f3aaae179bdad6d7",
+        "surfing/fec/gearbox/striped.py": "d8ff1c063cf627ee06a476816b8310d78a82456c0be3b4d49604e8cabe5b895a",
+        "surfing/fec/gearbox/vectors.py": "ec40cf333f966b50a17e7e953728b120656684923c29a82979ff189a9e67f233",
+        "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "link.log": "d7d41a097edd8172819704791018eefc3cd59ea5af6ba451a72234e3bad0a5dc"
+      },
+      "markers": [
+        "PASS fec_striped_tb frames=38"
+      ],
+      "run": "run.jPd0On4L",
+      "top": "fec_striped_tb"
+    },
+    "wave-fec-trained fec4_wave": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/trained/trained.json": "a7f000816f721317f7a1486ee4d97d73aca13204312bc001d5d25609bc54b2ab",
+        "build/fec/trained/trained.sv": "b39765b3995f0dae09f44ca5d25b75551169925fc08dcd4d64e9b75af5e08e29",
+        "surfing/fec/pulses/trained.py": "f28b4e72fe31aaeefedf27d3536c22468c03ee0665a545ccda5f4d0431153156"
+      },
+      "logs": {},
+      "markers": [
+        "SURF_CONE name=fec4_wave issue=1 tx_ps=3893 word=f5061f43c7",
+        "SURF_CONE name=fec4_wave issue=2 tx_ps=4613 word=ec407d3fc7",
+        "FEC_TRAINED word=f5061f43c7 got=1ee",
+        "SURF_CONE name=fec4_wave issue=3 tx_ps=5333 word=fc7f4a0419",
+        "FEC_TRAINED word=ec407d3fc7 got=046",
+        "SURF_CONE name=fec4_wave issue=4 tx_ps=6053 word=7f9e16e4e9",
+        "FEC_TRAINED word=fc7f4a0419 got=0a1",
+        "SURF_CONE name=fec4_wave issue=5 tx_ps=6773 word=db88abb624",
+        "FEC_TRAINED word=7f9e16e4e9 got=20f",
+        "SURF_CONE name=fec4_wave issue=6 tx_ps=7493 word=18d8ffff62",
+        "FEC_TRAINED word=db88abb624 got=2bc",
+        "SURF_CONE name=fec4_wave issue=7 tx_ps=8213 word=5a8a3dfdc9",
+        "FEC_TRAINED word=18d8ffff62 got=242",
+        "SURF_CONE name=fec4_wave issue=8 tx_ps=8933 word=ab4c24b543",
+        "FEC_TRAINED word=5a8a3dfdc9 got=37d",
+        "FEC_TRAINED word=ab4c24b543 got=109",
+        "PASS fec_trained_tb top=fec4_wave words=8"
+      ],
+      "run": "run.vLy2Y9TC",
+      "top": "fec_trained_tb"
+    },
+    "wave-fec-tx": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/encoder.hex": "9949038b1d6aa59cd178c4835f325112163d618eb11c7fed3b3ca18eac800b6d",
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/fec_tx_tb.sv": "42577720a87b901b4b1a609a87e7bfd1cf57a1a65de01e351eee534a7bcf14e5",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/encoder/run.py": "c1becbeeea966cb5934bd9fcdf313450a9194cf971bed3ac473e01ec7ee2afdb",
+        "surfing/fec/reference/annex.py": "2da6d9d8f23320181bd73a524697ad715660f3aeb687a3333c0e7aea8b6ea00b",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "encoder.log": "0fed16cc2182fb1744c9fbb5c88e9b40ea86764029caf0f89053dc7d3cad697e"
+      },
+      "markers": [
+        "PASS fec_tx_tb frames=156"
+      ],
+      "run": "run.y7sGPUy9",
+      "top": "fec_tx_tb"
+    },
+    "wave-fec-tx-group4": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/group4/encoder.hex": "c0ca76129962426284de6635d62712568939189d821f8f4fc31322d396a9680e",
+        "build/fec/encoder/group4/fec_tx_group4.sv": "c2c24f96788f19ae648ab62ccb11672e6fe6a648e71f5aaf2bd66b0bd7b97b2b",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/encoder/group4/fec_tx_group_tb.sv": "d034ba308fc7ee281cd4db2c593fe1e9a9f79609c3977765b64b732a33ffcd6a",
+        "surfing/fec/encoder/group4/generate.py": "3a4a2eaecd41f64d35e863405e4ca7b9195e660c83abf4f9ade91033a91a2c88",
+        "surfing/fec/encoder/group4/run.py": "867b57b8a214632d9935b3f2bd258707fc98d1df231a6dd38fd1caf7336eab36",
+        "surfing/fec/encoder/run.py": "c1becbeeea966cb5934bd9fcdf313450a9194cf971bed3ac473e01ec7ee2afdb",
+        "surfing/fec/reference/annex.py": "2da6d9d8f23320181bd73a524697ad715660f3aeb687a3333c0e7aea8b6ea00b",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "group4.log": "c2f1082460c8d642c651bcf130df8b565e87ad415bee010b6bf2d2311833bd23"
+      },
+      "markers": [
+        "PASS fec_tx_group_tb frames=156"
+      ],
+      "run": "run.xiWyXfAw",
+      "top": "fec_tx_group_tb"
+    },
+    "wave-fec-tx-pulses": {
+      "exit_code": 0,
+      "inputs": {
+        "build/fec/encoder/encoder.hex": "9949038b1d6aa59cd178c4835f325112163d618eb11c7fed3b3ca18eac800b6d",
+        "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+        "build/fec/encoder/fec_tx_tail_pulses.sv": "507013f072a6f5da425a032734419a512fe90afb2279dcd67c25a39070839e95",
+        "build/fec/encoder/pulses.json": "eca9dac850a24b95e5d4faad47307aec0b481a8e671f054e0f1320ebf9aba7b3",
+        "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+        "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+        "surfing/fec/encoder/fec_tx_tb.sv": "42577720a87b901b4b1a609a87e7bfd1cf57a1a65de01e351eee534a7bcf14e5",
+        "surfing/fec/encoder/generate.py": "9781c7ffcc99f60d37eba99773b199c5ac7ceae035c2ea9cf5b7aba9a405c13d",
+        "surfing/fec/encoder/run.py": "c1becbeeea966cb5934bd9fcdf313450a9194cf971bed3ac473e01ec7ee2afdb",
+        "surfing/fec/pulses/adapter.py": "8569b20ba30b60cc8530287e8c19641d8ed3b652578358196fee04fb4c4a1b1f",
+        "surfing/fec/pulses/register.py": "8a4ccfa963642ed70cfac5d935ab5ab46539ee10f8a8ea13cfbeedfaf0d72f08",
+        "surfing/fec/reference/annex.py": "2da6d9d8f23320181bd73a524697ad715660f3aeb687a3333c0e7aea8b6ea00b",
+        "surfing/fec/reference/rs544.py": "7989f6d2c50fb8ead01ade9d7710524d27a2897d5596fe3680473583ac153e36",
+        "surfing/fec/syndrome/generate.py": "3b0793de7405c3c05a6be797dd866a9c536d113e6190511eda1e8280d48fc6c4"
+      },
+      "logs": {
+        "encoder.log": "0fed16cc2182fb1744c9fbb5c88e9b40ea86764029caf0f89053dc7d3cad697e"
+      },
+      "markers": [
+        "PASS fec_tx_pulses launches=11793",
+        "PASS fec_tx_tb frames=156"
+      ],
+      "run": "run.lfp1Koe4",
+      "top": "fec_tx_tb"
+    }
+  }
+}

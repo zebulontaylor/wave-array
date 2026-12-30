@@ -1,0 +1,52 @@
+{
+  "cycles": 5953,
+  "accepted": 4076,
+  "resets": 17,
+  "gaps": 1860,
+  "streams": [
+    {
+      "variant": "original",
+      "kernel": "wave",
+      "frames": 54,
+      "latency": 2
+    },
+    {
+      "variant": "original",
+      "kernel": "pipe",
+      "frames": 53,
+      "latency": 3
+    },
+    {
+      "variant": "fold2",
+      "kernel": "wave",
+      "frames": 51,
+      "latency": 5
+    },
+    {
+      "variant": "fold2",
+      "kernel": "pipe",
+      "frames": 50,
+      "latency": 6
+    },
+    {
+      "variant": "fold4",
+      "kernel": "wave",
+      "frames": 50,
+      "latency": 6
+    },
+    {
+      "variant": "fold4",
+      "kernel": "pipe",
+      "frames": 49,
+      "latency": 7
+    }
+  ],
+  "sha256": {
+    "fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+    "fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+    "fec_stripe2.sv": "f94333a27680e12026843bc48bb9abc17f19ba4a5ed3f0f98e27d918db1d528b",
+    "fec_stripe4.sv": "a67b2286db7213eaa699acefc2af3ef6b385239fe5a395dd2ebbb73cdf672003",
+    "fec_fold_tb.sv": "876bf884d94be7b9788a8314b4ba5768cd2bf3f1a522aa36c04f940356798f1c",
+    "fold.log": "9d8c2ec1bd03a7c0ef09c9e5b2cb6f7ab4df790515435fe8974d11f28aeb9dea"
+  }
+}

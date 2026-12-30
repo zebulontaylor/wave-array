@@ -1,0 +1,55 @@
+{
+  "top": "fec_pow3_wave",
+  "timing_source": "Ideal 112 ps inertial delay, functional witness only.",
+  "graph_sha256": "6b1a14bd3a50fe9d7af7b3c227b379bf115b93674a7d810d96721c097b47eb8a",
+  "cycles": 431,
+  "period_ps": 720,
+  "high_ps": 360,
+  "latency": 3,
+  "observations": 816,
+  "model_sha256": "b7010de054698c706805fdbbb64e71aa794722b5cbca04dabdb062317ea438ea",
+  "eval_sha256": "ad73f5fd36cc7d26fd0ad3a3a26ace73ae6bc76cd25b14fe9644ff29410de46d",
+  "inputs_sha256": "7d72f46decc6a274ea106477ec85af18e4d27a915b9d62272fff51df696c7fc5",
+  "log_sha256": "eb177a8f00be7780510dc6fa3a792b5789a62cbba23ca7045872a5eaf058fefa",
+  "words": [
+    {
+      "denominator_edge": 134,
+      "denominator": 676,
+      "product_edge": 138,
+      "product": 494,
+      "correction_edge": 151,
+      "first_beat_roots": 1,
+      "first_symbol_correction": 818,
+      "first_output_edge": 223,
+      "failed": false,
+      "corrected": 15,
+      "first_symbol": 115
+    },
+    {
+      "denominator_edge": 202,
+      "denominator": 249,
+      "product_edge": 206,
+      "product": 559,
+      "correction_edge": 219,
+      "first_beat_roots": 1,
+      "first_symbol_correction": 199,
+      "first_output_edge": 291,
+      "failed": false,
+      "corrected": 15,
+      "first_symbol": 487
+    },
+    {
+      "denominator_edge": 270,
+      "denominator": 676,
+      "product_edge": 274,
+      "product": 495,
+      "correction_edge": 287,
+      "first_beat_roots": 1,
+      "first_symbol_correction": 976,
+      "first_output_edge": 359,
+      "failed": true,
+      "corrected": 0,
+      "first_symbol": 833
+    }
+  ]
+}

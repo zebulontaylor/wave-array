@@ -1,0 +1,4 @@
+read_verilog -sv -noautowire surfing/fec/key/fec_key.sv surfing/fec/key/product.sv
+prep -top product_check -flatten
+opt -full
+sat -verify -prove mismatch 0 -show-inputs -show-outputs

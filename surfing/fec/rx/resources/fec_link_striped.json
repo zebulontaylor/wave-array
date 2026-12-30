@@ -1,0 +1,48 @@
+{
+  "wave": {
+    "cells": {
+      "$_AND_": 141105,
+      "$_DFFE_PN_": 1344,
+      "$_DFFE_PP_": 24420,
+      "$_DFF_P_": 109691,
+      "$_MUX_": 58009,
+      "$_NOT_": 1225,
+      "$_OR_": 14183,
+      "$_SDFFCE_PN0P_": 8608,
+      "$_SDFFCE_PN1P_": 48,
+      "$_SDFFCE_PP0P_": 160,
+      "$_SDFFE_PP0P_": 4139,
+      "$_SDFF_PN0_": 1600,
+      "$_SDFF_PP0_": 224,
+      "$_XOR_": 580736,
+      "flops": 150234,
+      "logic_cells": 795258,
+      "memory_arrays": 64,
+      "memory_bits": 585808
+    },
+    "commands": [
+      "read_verilog -sv build/fec/syndrome/fec8x30.sv build/fec/syndrome/fec_stream.sv build/fec/eval/fec_chien.sv build/fec/eval/fec_eval.sv surfing/fec/key/fec_key.sv surfing/fec/rx/fec_rx.sv elastic/wave_boundary.sv build/fec/encoder/fec_tx_maps.sv surfing/fec/encoder/fec_encode_stream.sv surfing/fec/gearbox/fec_bank.sv surfing/fec/gearbox/fec_link.sv build/fec/striped/fec_stripe_maps.sv surfing/fec/gearbox/fec_striped.sv",
+      "synth -top fec_link_striped -run begin:fine",
+      "opt -fast -full",
+      "techmap",
+      "opt -fast",
+      "check -assert"
+    ],
+    "sources": {
+      "build/fec/encoder/fec_tx_maps.sv": "33f44407b12e3dfda347aa814cbe2516d712fc5ba5caa26f29390f3c60a6b549",
+      "build/fec/eval/fec_chien.sv": "f8d307c5211cd716274ec03a09f90f739a9e15c8ed1c5f8ec90aed9385990943",
+      "build/fec/eval/fec_eval.sv": "b5d88de06118162e151de6256dbe36ac0ea868e05a5f642a9b5d891907e3d7f1",
+      "build/fec/striped/fec_stripe_maps.sv": "649ecbf6fb68204cee01b53fd20d598b12b4a43b2b2a37088db0637a19af5897",
+      "build/fec/syndrome/fec8x30.sv": "58bf8a5cdf779201f1ea0874cf0304a044cbe609331de511fe7df85eb83b202c",
+      "build/fec/syndrome/fec_stream.sv": "2f50ba29a6befcbd95270ec046f98199d3e9f1791c3fafad50aea9f55cbdb42a",
+      "elastic/wave_boundary.sv": "e708222fbe71082b17ab4246d93daa96339963603916763d412e3711b8552a43",
+      "surfing/fec/encoder/fec_encode_stream.sv": "af929ada88d447f102e8ff856c107e55b44ced6a78ae8a41b5123c924645547e",
+      "surfing/fec/gearbox/fec_bank.sv": "4d53148a47d60a580a71153ea1d1c9797a1324d47bfc43c656b9fb2c99fa6ccb",
+      "surfing/fec/gearbox/fec_link.sv": "fd6a0ef693707b08b0de01bdf02b4f0490dcb16d7fc7097a9b4a87a9065109a9",
+      "surfing/fec/gearbox/fec_striped.sv": "8e02c152f8344c0e8ad537c39fd772c9262a7d388a502f58f3aaae179bdad6d7",
+      "surfing/fec/key/fec_key.sv": "8b9679be24855940156f3a3234bac2e42c7e0454fc7270cab9854c581d6d28e6",
+      "surfing/fec/rx/fec_rx.sv": "c1031eb1b3900789634785e4f31f0f10706e83113483e75c4be9000d507415a5"
+    },
+    "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)"
+  }
+}

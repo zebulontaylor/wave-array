@@ -1,0 +1,3 @@
+read_verilog -sv build/fec/eval/fec_eval.sv build/fec/products/*.sv surfing/fec/eval/products/prove.sv
+prep -top product_check -flatten
+sat -seq 7 -prove-skip 6 -prove ok 1 -verify

@@ -1,0 +1,12 @@
+read_verilog -sv -noautowire surfing/fec/key/interleaved/fec_key4.sv
+proc
+opt_clean
+expose -input fec_key4/w:delta0
+expose fec_key4/w:occupied fec_key4/w:available fec_key4/w:deg? fec_key4/w:spare? fec_key4/w:eligible? fec_key4/w:promote1 fec_key4/w:delta1 fec_key4/w:next_slot fec_key4/w:phase fec_key4/w:launch fec_key4/w:pending_tag fec_key4/w:skew fec_key4/w:done fec_key4/w:tag? fec_key4/w:valid? fec_key4/w:round? fec_key4/w:update? fec_key4/w:finish?
+read_verilog -sv -formal -noautowire surfing/fec/key/interleaved/schedule.sv
+hierarchy -check -top key4_schedule
+prep -top key4_schedule -flatten
+chformal -lower
+opt -full
+check -assert
+sat -seq 1 -tempinduct -maxsteps 3 -set-assumes -prove-asserts -verify -show-inputs -show-ports -show-regs
