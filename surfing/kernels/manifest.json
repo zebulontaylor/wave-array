@@ -1,0 +1,7 @@
+{
+  "dot4": {"inputs": {"a": 16, "b": 16}, "outputs": {"sum": 10}},
+  "mul8": {"inputs": {"a": 8, "b": 8}, "outputs": {"product": 16}},
+  "add16": {"inputs": {"a": 16, "b": 16}, "outputs": {"sum": 17}},
+  "popcount16": {"inputs": {"data": 16}, "outputs": {"count": 5}},
+  "sum8": {"inputs": {"data": 32}, "outputs": {"total": 7}}
+}

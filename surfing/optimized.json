@@ -1,0 +1,209 @@
+{
+  "compiler": "Y-2026.03_Full64",
+  "fanout": {
+    "dot4": {
+      "cells": 381,
+      "depth": 14,
+      "graph_sha256": "eaf31e1af95c56bff1a1b259bdd89d9ccdd8488f6282ddf9523bbfb2aba30c26",
+      "levels": [
+        64,
+        64,
+        45,
+        40,
+        31,
+        25,
+        21,
+        18,
+        15,
+        13,
+        12,
+        12,
+        11,
+        10
+      ],
+      "ops": {
+        "sand": 70,
+        "sbuf": 143,
+        "smaj": 54,
+        "sxor": 114
+      },
+      "sv_sha256": "3254cff59831d3764c03a509244b73f7712679d3001d04664018b925b689030a",
+      "terms": 64
+    },
+    "logs": {
+      "compile.log": "f6191763b09ad14aeb7c7c0873542425dc6b8276d411e75017782a3a1d75dcf4",
+      "simulation.log": "291355d455972bbabb62f8770673b9448a7aa8ce377314bc37301b3bf732c088",
+      "summary.log": "40d080de392b53aaa3541ddac064ec4599e24fb6472381d1465d9857db8bb75b",
+      "version.log": "4d498ebd89acca432be35233812f630060891c5ed5a0b7932df7392c9f0ced6d"
+    },
+    "tile": {
+      "cells": 1524,
+      "depth": 14,
+      "graph_sha256": "72d0c57a9cca3d8f22de8de26b794e019743a6cb5fc8eedb6471043fe1ce14d0",
+      "levels": [
+        256,
+        256,
+        180,
+        160,
+        124,
+        100,
+        84,
+        72,
+        60,
+        52,
+        48,
+        48,
+        44,
+        40
+      ],
+      "ops": {
+        "sand": 280,
+        "sbuf": 572,
+        "smaj": 216,
+        "sxor": 456
+      },
+      "sv_sha256": "1f386417c939c35f37e16d02595cbcbbfc72e93937f122854128a23a02ea75be",
+      "terms": 256
+    }
+  },
+  "fused": {
+    "dot4": {
+      "cells": 257,
+      "depth": 11,
+      "graph_sha256": "2b59159e36f78a477e2df2595ceeb261895bebf2064a0299ea1f30a3b517f108",
+      "levels": [
+        64,
+        45,
+        33,
+        23,
+        18,
+        14,
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "ops": {
+        "sand": 70,
+        "sbuf": 73,
+        "smaj": 54,
+        "sxor": 6,
+        "sxor3": 54
+      },
+      "sv_sha256": "3c7c1c12d23af769abacf0d7d6bedfc62171e5a91f56c3bf221938c5c4df2fe4",
+      "terms": 64
+    },
+    "logs": {
+      "compile.log": "6a68a37470f116f7156774798e6717ae4c4c4594d7c8da7437a3f6d7037a6859",
+      "simulation.log": "a82eb4ae1765816f9d547428e91062fc4840e103b36d2ebd4c95a4da6aff9e50",
+      "summary.log": "b26ccfed140423722f9fd29d5155ea24679b67b1dbd30bae674bbfea1e2ddfe5",
+      "version.log": "6c2786ba888122489b6af136572561bd804020b2d876f5ca6f4579f3f2144f63"
+    },
+    "tile": {
+      "cells": 1028,
+      "depth": 11,
+      "graph_sha256": "eb984d360bd53996501950aa218794ce3955a97be67ab8a39a416366ab1ec71b",
+      "levels": [
+        256,
+        180,
+        132,
+        92,
+        72,
+        56,
+        56,
+        52,
+        48,
+        44,
+        40
+      ],
+      "ops": {
+        "sand": 280,
+        "sbuf": 292,
+        "smaj": 216,
+        "sxor": 24,
+        "sxor3": 216
+      },
+      "sv_sha256": "fd4d0cb44edb32db7c04c4ce9e6c63bbe9445c38f3d8e0c09b1ff4686ae0452e",
+      "terms": 256
+    }
+  },
+  "launches": 10000,
+  "sources": {
+    "rtl/dot4.sv": "2f2bd3cb6010605d1eda9b0a495d295cdc63cce10f685b8f154f1f18a4c3f43a",
+    "rtl/dot4_tile.sv": "d7f92feb1f5ee3a71cc88dbce3a77cdcf3f41e2e2be2e974bd3d7e44ee2dcbc4",
+    "surfing/graph.py": "8139457f897db4901fd9ddabd983770829632fa4e3a1bf5e5d73baae21dd0bba",
+    "surfing/optimized.py": "0aeea2922a66c11171b76be91170686edbc05e8559ff27f6226ee6b0038b29e8",
+    "surfing/prove.py": "8bc9c48256f0607dd33e11cd56fb7bb5a20489119634f9b0bcbc798fa46e952d",
+    "surfing/surfing_tb.sv": "28309aaa7423e5d7255bd27a4daa6e6464a17e99282c40236bdb90b2b47c8e8c"
+  },
+  "staggered": {
+    "dot4": {
+      "cells": 445,
+      "depth": 15,
+      "graph_sha256": "d35a2bd43dcc36510c1ff33c64227f9439d63182855d50219bcfc23a128fa1b5",
+      "levels": [
+        64,
+        64,
+        64,
+        45,
+        40,
+        31,
+        25,
+        21,
+        18,
+        15,
+        13,
+        12,
+        12,
+        11,
+        10
+      ],
+      "ops": {
+        "sand": 70,
+        "sbuf": 207,
+        "smaj": 54,
+        "sxor": 114
+      },
+      "sv_sha256": "43a1df1feb5d4966645cab78c3e56a82a3d498e47695b91a78eaeaae0cbd5cf9",
+      "terms": 64
+    },
+    "logs": {
+      "compile.log": "b5102aaab2665d279d82edec7fbe0f408d265771b037863f021cf06c17a4a6d0",
+      "simulation.log": "86c53783e851075b7150746164b8d45a762a2729cdafab89a60698793a1d31cc",
+      "summary.log": "01f93e1668f428d34950476d8fd7f98a8d31660e46a536c573a97ec6eb48abb9",
+      "version.log": "48a85ad383565fee761eff67a6efe788939a85a0c590ab19dbeefd738c33161c"
+    },
+    "tile": {
+      "cells": 1844,
+      "depth": 16,
+      "graph_sha256": "3cf7c8f7592c2fcc9523d6ac79812c71777f7dddae346cfcfd35d0456e377f1a",
+      "levels": [
+        112,
+        160,
+        220,
+        236,
+        220,
+        176,
+        140,
+        112,
+        88,
+        76,
+        64,
+        56,
+        52,
+        48,
+        44,
+        40
+      ],
+      "ops": {
+        "sand": 280,
+        "sbuf": 892,
+        "smaj": 216,
+        "sxor": 456
+      },
+      "sv_sha256": "1f89748c048aa9808b18b79c0e178658ab8eba796e4d7d3ea01fa265ef581d99",
+      "terms": 256
+    }
+  }
+}

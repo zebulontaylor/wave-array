@@ -1,0 +1,174 @@
+{
+  "checks": {
+    "build/surfing/tile.json": "a1d8bdcc323bc228e4b410fda116949e226ab0b012b856e21d593c9a9ece3cc5",
+    "surfing/graph.py": "8139457f897db4901fd9ddabd983770829632fa4e3a1bf5e5d73baae21dd0bba"
+  },
+  "graphs": {
+    "add2": {
+      "cell_sat_cases": 18,
+      "cells": 11,
+      "depth": 3,
+      "fanout": {
+        "1": 10,
+        "2": 5
+      },
+      "graph_sha256": "786a18315835ce8c9a61a0b7feab6b30e578135fde0cd43a25edad2f94441726",
+      "inputs": 4,
+      "levels": [
+        4,
+        4,
+        3
+      ],
+      "ops": {
+        "sand": 1,
+        "sbuf": 6,
+        "smaj": 1,
+        "sxor": 3
+      },
+      "outputs": 3,
+      "sv_sha256": "bbc9e51cc74741af0ea903007442f46f20b557d8fad309725c05926d41afd3bb",
+      "terms": 4
+    },
+    "dot4": {
+      "cell_sat_cases": 18,
+      "cells": 452,
+      "depth": 15,
+      "fanout": {
+        "1": 214,
+        "2": 270
+      },
+      "graph_sha256": "7f0b7f48b0e27c526bd5a30fb0d312cdefb4eb6e5f458f497d239a7c4a5f47c2",
+      "inputs": 32,
+      "levels": [
+        64,
+        64,
+        64,
+        49,
+        40,
+        31,
+        26,
+        21,
+        18,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+      ],
+      "ops": {
+        "sand": 70,
+        "sbuf": 214,
+        "smaj": 54,
+        "sxor": 114
+      },
+      "outputs": 10,
+      "sv_sha256": "e3f1ff0a9f10b4f422e5ea05a11d96f75ad011786d06a34e629c7da5e756a248",
+      "terms": 64
+    },
+    "fa": {
+      "cell_sat_cases": 14,
+      "cells": 5,
+      "depth": 2,
+      "fanout": {
+        "1": 5,
+        "2": 3
+      },
+      "graph_sha256": "49e61785b0006c92b852933e6e3578461ab84ac5a8000ea90c79e44801061393",
+      "inputs": 3,
+      "levels": [
+        3,
+        2
+      ],
+      "ops": {
+        "sbuf": 2,
+        "smaj": 1,
+        "sxor": 2
+      },
+      "outputs": 2,
+      "sv_sha256": "7464a5a3d646cd0dc4bfafec2e54df89698c4197676765ae7af8ef6271d64f81",
+      "terms": 3
+    },
+    "mul2": {
+      "cell_sat_cases": 10,
+      "cells": 12,
+      "depth": 3,
+      "fanout": {
+        "1": 8,
+        "2": 8
+      },
+      "graph_sha256": "b2044d8a2b8a8f31292837d7857211ddb9c48dca15ae247ffc5a28832ec7a138",
+      "inputs": 4,
+      "levels": [
+        4,
+        4,
+        4
+      ],
+      "ops": {
+        "sand": 6,
+        "sbuf": 4,
+        "sxor": 2
+      },
+      "outputs": 4,
+      "sv_sha256": "e57a8c2ca8ef68fff5a2b1f129e28d771531a30694c81de182b1f515c37853bf",
+      "terms": 4
+    },
+    "tile": {
+      "cell_sat_cases": 18,
+      "cells": 1936,
+      "depth": 16,
+      "fanout": {
+        "1": 856,
+        "2": 1144
+      },
+      "graph_sha256": "a1d8bdcc323bc228e4b410fda116949e226ab0b012b856e21d593c9a9ece3cc5",
+      "inputs": 64,
+      "levels": [
+        128,
+        256,
+        256,
+        256,
+        196,
+        160,
+        124,
+        104,
+        84,
+        72,
+        60,
+        56,
+        52,
+        48,
+        44,
+        40
+      ],
+      "ops": {
+        "sand": 280,
+        "sbuf": 984,
+        "smaj": 216,
+        "sxor": 456
+      },
+      "outputs": 40,
+      "sv_sha256": "470069e9e636422e25ef0d78dab9616b59ca623188f652e9e4d3804f8fe48250",
+      "terms": 256
+    }
+  },
+  "proof_sha256": "8bc9c48256f0607dd33e11cd56fb7bb5a20489119634f9b0bcbc798fa46e952d",
+  "vcs": {
+    "compiler": "Y-2026.03_Full64",
+    "inputs": {
+      "build/surfing/tile.sv": "470069e9e636422e25ef0d78dab9616b59ca623188f652e9e4d3804f8fe48250",
+      "rtl/dot4.sv": "2f2bd3cb6010605d1eda9b0a495d295cdc63cce10f685b8f154f1f18a4c3f43a",
+      "rtl/dot4_tile.sv": "d7f92feb1f5ee3a71cc88dbce3a77cdcf3f41e2e2be2e974bd3d7e44ee2dcbc4",
+      "surfing/surfing_tb.sv": "28309aaa7423e5d7255bd27a4daa6e6464a17e99282c40236bdb90b2b47c8e8c"
+    },
+    "launches": 10000,
+    "logs": {
+      "compile.log": "794dc296ade3befcfd57b954c2df888b43e66679e223b549cfa670589f7ca06c",
+      "simulation.log": "69f1ce529738176ee010726e6635eb6803ea835e4b089ea132fc8a455468ce36",
+      "summary.log": "2aca43fe5a867cfd66ed9c904e24f65a1e4cb866c1597d03c70e668d50de7e4e",
+      "version.log": "1526259554bbd04293fd07fae52153051c4555048cc58059f9eb3ce74bc5911f"
+    },
+    "top": "surfing_tb"
+  },
+  "yosys": "Yosys 0.59+110 (git sha1 8ea51e147, clang++ 18.1.8 -fPIC -O3)"
+}
